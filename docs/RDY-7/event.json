@@ -1,0 +1,4425 @@
+{
+  "event": [
+    {
+      "id": "demo-bruins",
+      "title": "Boston Bruins vs Montréal Canadiens",
+      "venue": "TD Garden",
+      "timezone": "America/New_York",
+      "local_date": "2026-12-09",
+      "as_of": "17:10",
+      "shift_start": "14:00",
+      "shift_end": "22:00",
+      "puck_drop": "19:00",
+      "capacity": 17850,
+      "sold": 16800,
+      "is_demo": 1
+    }
+  ],
+  "zones": [
+    {
+      "zone": 1,
+      "supervisor": "Avery Brooks",
+      "work_contact": "avery.brooks@crew.example",
+      "can_edit": 1
+    },
+    {
+      "zone": 2,
+      "supervisor": "Alex Novak",
+      "work_contact": "alex.novak@crew.example",
+      "can_edit": 0
+    },
+    {
+      "zone": 3,
+      "supervisor": "Drew Stewart",
+      "work_contact": "drew.stewart@crew.example",
+      "can_edit": 0
+    },
+    {
+      "zone": 4,
+      "supervisor": "Robin Scott",
+      "work_contact": "robin.scott@crew.example",
+      "can_edit": 0
+    },
+    {
+      "zone": 5,
+      "supervisor": "Dana Ruiz",
+      "work_contact": "dana.ruiz@crew.example",
+      "can_edit": 0
+    },
+    {
+      "zone": 6,
+      "supervisor": "Jamie Kim",
+      "work_contact": "jamie.kim@crew.example",
+      "can_edit": 0
+    }
+  ],
+  "sections": [
+    {
+      "section": 1,
+      "zone": 5,
+      "capacity": 480,
+      "sold": 477,
+      "scanned": 191,
+      "seated": 164,
+      "center_x": 999.87,
+      "center_y": 932.12
+    },
+    {
+      "section": 2,
+      "zone": 5,
+      "capacity": 480,
+      "sold": 462,
+      "scanned": 203,
+      "seated": 175,
+      "center_x": 857.17,
+      "center_y": 932.12
+    },
+    {
+      "section": 3,
+      "zone": 5,
+      "capacity": 480,
+      "sold": 473,
+      "scanned": 227,
+      "seated": 195,
+      "center_x": 714.19,
+      "center_y": 932.12
+    },
+    {
+      "section": 4,
+      "zone": 6,
+      "capacity": 480,
+      "sold": 451,
+      "scanned": 235,
+      "seated": 202,
+      "center_x": 581.31,
+      "center_y": 906.72
+    },
+    {
+      "section": 5,
+      "zone": 6,
+      "capacity": 480,
+      "sold": 437,
+      "scanned": 245,
+      "seated": 211,
+      "center_x": 487.75,
+      "center_y": 815.72
+    },
+    {
+      "section": 6,
+      "zone": 6,
+      "capacity": 480,
+      "sold": 450,
+      "scanned": 270,
+      "seated": 232,
+      "center_x": 459.52,
+      "center_y": 699.4
+    },
+    {
+      "section": 7,
+      "zone": 1,
+      "capacity": 480,
+      "sold": 464,
+      "scanned": 167,
+      "seated": 144,
+      "center_x": 459.43,
+      "center_y": 589.49
+    },
+    {
+      "section": 8,
+      "zone": 1,
+      "capacity": 480,
+      "sold": 400,
+      "scanned": 160,
+      "seated": 138,
+      "center_x": 487.95,
+      "center_y": 473.18
+    },
+    {
+      "section": 9,
+      "zone": 1,
+      "capacity": 480,
+      "sold": 475,
+      "scanned": 209,
+      "seated": 180,
+      "center_x": 581.0,
+      "center_y": 382.18
+    },
+    {
+      "section": 10,
+      "zone": 1,
+      "capacity": 480,
+      "sold": 453,
+      "scanned": 217,
+      "seated": 187,
+      "center_x": 714.7,
+      "center_y": 356.77
+    },
+    {
+      "section": 11,
+      "zone": 2,
+      "capacity": 480,
+      "sold": 448,
+      "scanned": 233,
+      "seated": 200,
+      "center_x": 857.2,
+      "center_y": 356.77
+    },
+    {
+      "section": 12,
+      "zone": 2,
+      "capacity": 480,
+      "sold": 473,
+      "scanned": 265,
+      "seated": 228,
+      "center_x": 999.85,
+      "center_y": 356.77
+    },
+    {
+      "section": 13,
+      "zone": 2,
+      "capacity": 480,
+      "sold": 476,
+      "scanned": 286,
+      "seated": 246,
+      "center_x": 1142.22,
+      "center_y": 356.77
+    },
+    {
+      "section": 14,
+      "zone": 2,
+      "capacity": 480,
+      "sold": 466,
+      "scanned": 168,
+      "seated": 144,
+      "center_x": 1285.4,
+      "center_y": 356.77
+    },
+    {
+      "section": 15,
+      "zone": 3,
+      "capacity": 480,
+      "sold": 438,
+      "scanned": 175,
+      "seated": 150,
+      "center_x": 1418.58,
+      "center_y": 382.18
+    },
+    {
+      "section": 16,
+      "zone": 3,
+      "capacity": 480,
+      "sold": 447,
+      "scanned": 197,
+      "seated": 169,
+      "center_x": 1511.83,
+      "center_y": 473.18
+    },
+    {
+      "section": 17,
+      "zone": 3,
+      "capacity": 480,
+      "sold": 454,
+      "scanned": 218,
+      "seated": 187,
+      "center_x": 1539.88,
+      "center_y": 589.49
+    },
+    {
+      "section": 18,
+      "zone": 4,
+      "capacity": 480,
+      "sold": 430,
+      "scanned": 224,
+      "seated": 193,
+      "center_x": 1539.77,
+      "center_y": 699.4
+    },
+    {
+      "section": 19,
+      "zone": 4,
+      "capacity": 480,
+      "sold": 452,
+      "scanned": 253,
+      "seated": 218,
+      "center_x": 1511.83,
+      "center_y": 815.72
+    },
+    {
+      "section": 20,
+      "zone": 4,
+      "capacity": 480,
+      "sold": 474,
+      "scanned": 284,
+      "seated": 244,
+      "center_x": 1351.34,
+      "center_y": 929.14
+    },
+    {
+      "section": 21,
+      "zone": 5,
+      "capacity": 480,
+      "sold": 477,
+      "scanned": 172,
+      "seated": 148,
+      "center_x": 1142.53,
+      "center_y": 932.12
+    }
+  ],
+  "seat_rows": [
+    {
+      "section": 1,
+      "row_number": 1,
+      "seat_states": "TTSSTTTTTTSTTTSTSTTT"
+    },
+    {
+      "section": 1,
+      "row_number": 2,
+      "seat_states": "STSTTTTTTTSGSTTSTSTT"
+    },
+    {
+      "section": 1,
+      "row_number": 3,
+      "seat_states": "STSTTSSTTSTSTSTGTSST"
+    },
+    {
+      "section": 1,
+      "row_number": 4,
+      "seat_states": "STTTSSTTSSTSTSTSGTTT"
+    },
+    {
+      "section": 1,
+      "row_number": 5,
+      "seat_states": "TSTTTSSSSGTSTTSTTTSS"
+    },
+    {
+      "section": 1,
+      "row_number": 6,
+      "seat_states": "TTTTTTTTSTSTTSTSGSTS"
+    },
+    {
+      "section": 1,
+      "row_number": 7,
+      "seat_states": "TTSSTTSTSSTSTTTTSSTS"
+    },
+    {
+      "section": 1,
+      "row_number": 8,
+      "seat_states": "STSGSTTTSSSTTSTSTTTT"
+    },
+    {
+      "section": 1,
+      "row_number": 9,
+      "seat_states": "STTTTTSTSTTTTTSSTTST"
+    },
+    {
+      "section": 1,
+      "row_number": 10,
+      "seat_states": "TTTTSTTTTTTTSTSTTTGS"
+    },
+    {
+      "section": 1,
+      "row_number": 11,
+      "seat_states": "STTTSSTTTTSTTGTTGTTT"
+    },
+    {
+      "section": 1,
+      "row_number": 12,
+      "seat_states": "GTTTSTTTSTTSTTTTTTSS"
+    },
+    {
+      "section": 1,
+      "row_number": 13,
+      "seat_states": "TTTTSSTSTSSTSTSTTSTT"
+    },
+    {
+      "section": 1,
+      "row_number": 14,
+      "seat_states": "TTTTTTTTTGTTTTTTSTTG"
+    },
+    {
+      "section": 1,
+      "row_number": 15,
+      "seat_states": "TSSTSTTSTTGTSTTSG-SG"
+    },
+    {
+      "section": 1,
+      "row_number": 16,
+      "seat_states": "STTTSTSTTSTTSTSSSTTS"
+    },
+    {
+      "section": 1,
+      "row_number": 17,
+      "seat_states": "STTTTTSGS-STGSSTSSTT"
+    },
+    {
+      "section": 1,
+      "row_number": 18,
+      "seat_states": "TSSSTTTSSSTTSSTTGSTT"
+    },
+    {
+      "section": 1,
+      "row_number": 19,
+      "seat_states": "TTSTTTTSTT-TTSSTGSSS"
+    },
+    {
+      "section": 1,
+      "row_number": 20,
+      "seat_states": "TTTTSTTTTTSTTTTTSTSS"
+    },
+    {
+      "section": 1,
+      "row_number": 21,
+      "seat_states": "STTSSGGTSTTSTTSTSTTT"
+    },
+    {
+      "section": 1,
+      "row_number": 22,
+      "seat_states": "SSSSTTSSTSTSTTSTGTTS"
+    },
+    {
+      "section": 1,
+      "row_number": 23,
+      "seat_states": "TGSTTTTSTTTTGSSGSGST"
+    },
+    {
+      "section": 1,
+      "row_number": 24,
+      "seat_states": "STTTSTTTSSSSGSTTTTST"
+    },
+    {
+      "section": 2,
+      "row_number": 1,
+      "seat_states": "STT-TSTSTSGTSSTTSG-T"
+    },
+    {
+      "section": 2,
+      "row_number": 2,
+      "seat_states": "GTTSSGTST-TSTTS-TSTS"
+    },
+    {
+      "section": 2,
+      "row_number": 3,
+      "seat_states": "SSSTTTTTTSSTSTGSTTTS"
+    },
+    {
+      "section": 2,
+      "row_number": 4,
+      "seat_states": "GSTTSTTSSSSSTTTTTTTT"
+    },
+    {
+      "section": 2,
+      "row_number": 5,
+      "seat_states": "TSTSTTTTSTTGTTTGTTTT"
+    },
+    {
+      "section": 2,
+      "row_number": 6,
+      "seat_states": "TTSTTTTST-TTTTTSTSSS"
+    },
+    {
+      "section": 2,
+      "row_number": 7,
+      "seat_states": "TTTTSTSTTTSSSGSTTSTT"
+    },
+    {
+      "section": 2,
+      "row_number": 8,
+      "seat_states": "SSSSSTSTTTTSGTTTTTSG"
+    },
+    {
+      "section": 2,
+      "row_number": 9,
+      "seat_states": "-SSSTSSTTTSSSS-TTTST"
+    },
+    {
+      "section": 2,
+      "row_number": 10,
+      "seat_states": "SSTSTSSTSTSTTTTTSGTT"
+    },
+    {
+      "section": 2,
+      "row_number": 11,
+      "seat_states": "STSTTTTSTTTTSSTSTTT-"
+    },
+    {
+      "section": 2,
+      "row_number": 12,
+      "seat_states": "TTTSTSSSTTGSSTT-TSTT"
+    },
+    {
+      "section": 2,
+      "row_number": 13,
+      "seat_states": "STTTT-STTTTGSTSTTT-G"
+    },
+    {
+      "section": 2,
+      "row_number": 14,
+      "seat_states": "TSTTGTGSST-SSSTSSTGT"
+    },
+    {
+      "section": 2,
+      "row_number": 15,
+      "seat_states": "TGTSTTTTSTSTTTSTTSTT"
+    },
+    {
+      "section": 2,
+      "row_number": 16,
+      "seat_states": "GTTSTTTSTTTTTSSTTSTT"
+    },
+    {
+      "section": 2,
+      "row_number": 17,
+      "seat_states": "TTTSSTTTSTGSSSSSSSST"
+    },
+    {
+      "section": 2,
+      "row_number": 18,
+      "seat_states": "TT-TTTSSSSTTTS-SST-S"
+    },
+    {
+      "section": 2,
+      "row_number": 19,
+      "seat_states": "TSTSSSTTSGGSTTST-SST"
+    },
+    {
+      "section": 2,
+      "row_number": 20,
+      "seat_states": "TSTTTTTSTSTGS-STTTTT"
+    },
+    {
+      "section": 2,
+      "row_number": 21,
+      "seat_states": "SSTTTSSTSTSTSTSTSTTS"
+    },
+    {
+      "section": 2,
+      "row_number": 22,
+      "seat_states": "TTGTTTTTSSSSSSTTSSTS"
+    },
+    {
+      "section": 2,
+      "row_number": 23,
+      "seat_states": "TTTS-TTTSSGTTSTGSSGS"
+    },
+    {
+      "section": 2,
+      "row_number": 24,
+      "seat_states": "STSSTTSSTSSTTTTSTSST"
+    },
+    {
+      "section": 3,
+      "row_number": 1,
+      "seat_states": "STTTSTTSTTTGSTSTTSTT"
+    },
+    {
+      "section": 3,
+      "row_number": 2,
+      "seat_states": "SS-TSTSTTSTSSTSTTTTS"
+    },
+    {
+      "section": 3,
+      "row_number": 3,
+      "seat_states": "SSTTSSTSGTSTTTSSTTSG"
+    },
+    {
+      "section": 3,
+      "row_number": 4,
+      "seat_states": "SSTTGSTSSSSTTSTS-STS"
+    },
+    {
+      "section": 3,
+      "row_number": 5,
+      "seat_states": "TSTSSTTTGSTTTSTSGTTS"
+    },
+    {
+      "section": 3,
+      "row_number": 6,
+      "seat_states": "TTGTTSSSTTSTTTTSTSTS"
+    },
+    {
+      "section": 3,
+      "row_number": 7,
+      "seat_states": "TSTGSSSSSSTGTTTTTTTT"
+    },
+    {
+      "section": 3,
+      "row_number": 8,
+      "seat_states": "SGSSTTSSSSSSTGTGTSST"
+    },
+    {
+      "section": 3,
+      "row_number": 9,
+      "seat_states": "TTTTT--SSSTTSTTSTTSS"
+    },
+    {
+      "section": 3,
+      "row_number": 10,
+      "seat_states": "TSS-TGGSTTTTSTSTSTST"
+    },
+    {
+      "section": 3,
+      "row_number": 11,
+      "seat_states": "TTTSSSTSTTSSTTTTTS-T"
+    },
+    {
+      "section": 3,
+      "row_number": 12,
+      "seat_states": "TTTTSTTTTSSTTSSSSTGT"
+    },
+    {
+      "section": 3,
+      "row_number": 13,
+      "seat_states": "SSTTTSTTTTSSTTGTTSSS"
+    },
+    {
+      "section": 3,
+      "row_number": 14,
+      "seat_states": "TGSTTSSSSSTTTSTTGTTS"
+    },
+    {
+      "section": 3,
+      "row_number": 15,
+      "seat_states": "TTTST-TSSSSSTSSSTSST"
+    },
+    {
+      "section": 3,
+      "row_number": 16,
+      "seat_states": "TSTSTTTSSTSTSSTTTSTS"
+    },
+    {
+      "section": 3,
+      "row_number": 17,
+      "seat_states": "GTSTTSGTSTSSSTTTSSTS"
+    },
+    {
+      "section": 3,
+      "row_number": 18,
+      "seat_states": "STTTTSTSTTSTTSSTTTGS"
+    },
+    {
+      "section": 3,
+      "row_number": 19,
+      "seat_states": "SGTTSGGTTTTTSSTTSSST"
+    },
+    {
+      "section": 3,
+      "row_number": 20,
+      "seat_states": "SSTTSSTSTGTGSTSTTTTT"
+    },
+    {
+      "section": 3,
+      "row_number": 21,
+      "seat_states": "SSTTTTSSSTSSTTSSSTGS"
+    },
+    {
+      "section": 3,
+      "row_number": 22,
+      "seat_states": "TTSTSSSSTTTSTTTTTSSS"
+    },
+    {
+      "section": 3,
+      "row_number": 23,
+      "seat_states": "TTTTTSTTSTTGSSTSTTGT"
+    },
+    {
+      "section": 3,
+      "row_number": 24,
+      "seat_states": "TTTTSSGSTSSGTSTGSSST"
+    },
+    {
+      "section": 4,
+      "row_number": 1,
+      "seat_states": "TTSSTTTTTSTTSTSTTSSS"
+    },
+    {
+      "section": 4,
+      "row_number": 2,
+      "seat_states": "TTSSTSTT-TTS--SSSTTT"
+    },
+    {
+      "section": 4,
+      "row_number": 3,
+      "seat_states": "TTSSSSGTTSSTSTTTSTSS"
+    },
+    {
+      "section": 4,
+      "row_number": 4,
+      "seat_states": "TGSTTTSSTSSSSSSTSTTT"
+    },
+    {
+      "section": 4,
+      "row_number": 5,
+      "seat_states": "STTTTSTSGSTSTT-SSSST"
+    },
+    {
+      "section": 4,
+      "row_number": 6,
+      "seat_states": "SSSSGTTS-TSSTSTSSTST"
+    },
+    {
+      "section": 4,
+      "row_number": 7,
+      "seat_states": "SGTSSTSSSTGSTGTTTSTS"
+    },
+    {
+      "section": 4,
+      "row_number": 8,
+      "seat_states": "SSSST--SSSTSSTTSSTST"
+    },
+    {
+      "section": 4,
+      "row_number": 9,
+      "seat_states": "GSSSTGSSTSSTTSSGSTTT"
+    },
+    {
+      "section": 4,
+      "row_number": 10,
+      "seat_states": "SSSS-TTSSSSTTTSTTTST"
+    },
+    {
+      "section": 4,
+      "row_number": 11,
+      "seat_states": "-STS-TGGTSTTGTTTTTTS"
+    },
+    {
+      "section": 4,
+      "row_number": 12,
+      "seat_states": "TTSTTGTSTTS-TSS-SSST"
+    },
+    {
+      "section": 4,
+      "row_number": 13,
+      "seat_states": "SSTTSSSTTSSTT-STGST-"
+    },
+    {
+      "section": 4,
+      "row_number": 14,
+      "seat_states": "TGS-STTTSSSTGS-TSTST"
+    },
+    {
+      "section": 4,
+      "row_number": 15,
+      "seat_states": "GSTSS-SSTTS--GTTSTSS"
+    },
+    {
+      "section": 4,
+      "row_number": 16,
+      "seat_states": "TTSSTSTT-TSSTTSTTSTS"
+    },
+    {
+      "section": 4,
+      "row_number": 17,
+      "seat_states": "STTTT-TTSSSGTSSTS-TG"
+    },
+    {
+      "section": 4,
+      "row_number": 18,
+      "seat_states": "TTST-GSGSSTTSTGSTTTS"
+    },
+    {
+      "section": 4,
+      "row_number": 19,
+      "seat_states": "TTSSSGSTSGSTTTTTTSTS"
+    },
+    {
+      "section": 4,
+      "row_number": 20,
+      "seat_states": "TSGSSSSSTS-TSSSTSTTT"
+    },
+    {
+      "section": 4,
+      "row_number": 21,
+      "seat_states": "TSTTSTSTTTGTSGTTTTST"
+    },
+    {
+      "section": 4,
+      "row_number": 22,
+      "seat_states": "GTS--STTTSTSTSSTSTTT"
+    },
+    {
+      "section": 4,
+      "row_number": 23,
+      "seat_states": "TSSTSTTTSGTSSSSSTTST"
+    },
+    {
+      "section": 4,
+      "row_number": 24,
+      "seat_states": "GSTTTSS-TSSTTT-TTGT-"
+    },
+    {
+      "section": 5,
+      "row_number": 1,
+      "seat_states": "SSTT-STTSTSSGSSTTTSG"
+    },
+    {
+      "section": 5,
+      "row_number": 2,
+      "seat_states": "TTTGSTTSST-STSSTTTST"
+    },
+    {
+      "section": 5,
+      "row_number": 3,
+      "seat_states": "STS--T-TTTTGSTSTGTGS"
+    },
+    {
+      "section": 5,
+      "row_number": 4,
+      "seat_states": "GSSSSST-TS-TGS-SGSSS"
+    },
+    {
+      "section": 5,
+      "row_number": 5,
+      "seat_states": "TG-SSTTS-TTSSSSTSSST"
+    },
+    {
+      "section": 5,
+      "row_number": 6,
+      "seat_states": "SST-STTTT-TTTTTTTT-S"
+    },
+    {
+      "section": 5,
+      "row_number": 7,
+      "seat_states": "SSSTTSTTGTSTSSSTSSST"
+    },
+    {
+      "section": 5,
+      "row_number": 8,
+      "seat_states": "SSSGGTTT-TTSSSSTSSSS"
+    },
+    {
+      "section": 5,
+      "row_number": 9,
+      "seat_states": "TT-TT-SSTGTSTTTSTT-S"
+    },
+    {
+      "section": 5,
+      "row_number": 10,
+      "seat_states": "-STTSSSS-TSSTSSSTTST"
+    },
+    {
+      "section": 5,
+      "row_number": 11,
+      "seat_states": "TSTTSSTTTSTTSTTSTSSS"
+    },
+    {
+      "section": 5,
+      "row_number": 12,
+      "seat_states": "TGTSSTSTTSSTTSTTTSTS"
+    },
+    {
+      "section": 5,
+      "row_number": 13,
+      "seat_states": "TTSSTSSSSS-STSTTTSS-"
+    },
+    {
+      "section": 5,
+      "row_number": 14,
+      "seat_states": "TGSSTSSTSG-TTGSTTT-T"
+    },
+    {
+      "section": 5,
+      "row_number": 15,
+      "seat_states": "SS-STSSSSTSTTTTTSS-S"
+    },
+    {
+      "section": 5,
+      "row_number": 16,
+      "seat_states": "-SSGSTGSSSTSSGSTTSST"
+    },
+    {
+      "section": 5,
+      "row_number": 17,
+      "seat_states": "-TTSSSSGTG-TTSTTTS-T"
+    },
+    {
+      "section": 5,
+      "row_number": 18,
+      "seat_states": "SSSSSSGGSSTGSSSSSTTG"
+    },
+    {
+      "section": 5,
+      "row_number": 19,
+      "seat_states": "STGSSTSTT-S-TSTTSSSS"
+    },
+    {
+      "section": 5,
+      "row_number": 20,
+      "seat_states": "SSTTGTSSSSS-TSSSS-S-"
+    },
+    {
+      "section": 5,
+      "row_number": 21,
+      "seat_states": "TSTSTSSSTSTS--SG-STT"
+    },
+    {
+      "section": 5,
+      "row_number": 22,
+      "seat_states": "TSTGSSTTT-TTSSG-TTTS"
+    },
+    {
+      "section": 5,
+      "row_number": 23,
+      "seat_states": "TSSSTSSTSTGSSTT--TTT"
+    },
+    {
+      "section": 5,
+      "row_number": 24,
+      "seat_states": "TTTT-TT-SSSTSTTSGSST"
+    },
+    {
+      "section": 6,
+      "row_number": 1,
+      "seat_states": "S-TTSSTGTSSGTSSSGSTT"
+    },
+    {
+      "section": 6,
+      "row_number": 2,
+      "seat_states": "SSGSSTTTST-STTSTSSTT"
+    },
+    {
+      "section": 6,
+      "row_number": 3,
+      "seat_states": "SSSSSSSTSSTGSTSTTSTS"
+    },
+    {
+      "section": 6,
+      "row_number": 4,
+      "seat_states": "TSS-STTTSTSTSSSSTTSS"
+    },
+    {
+      "section": 6,
+      "row_number": 5,
+      "seat_states": "TSSSTTTGGSTGGSSTTTST"
+    },
+    {
+      "section": 6,
+      "row_number": 6,
+      "seat_states": "S-STGTTSTSTSSSSSSTTT"
+    },
+    {
+      "section": 6,
+      "row_number": 7,
+      "seat_states": "SSTT--G-GGSSSTSTSSTS"
+    },
+    {
+      "section": 6,
+      "row_number": 8,
+      "seat_states": "SSSSTSSSTGGSTSTTSTTT"
+    },
+    {
+      "section": 6,
+      "row_number": 9,
+      "seat_states": "S-S-TSTGSGTSTGSSSTTG"
+    },
+    {
+      "section": 6,
+      "row_number": 10,
+      "seat_states": "T-TGSSSSSSSSTSTGSSTT"
+    },
+    {
+      "section": 6,
+      "row_number": 11,
+      "seat_states": "SSSSST-STTTSSTS-STST"
+    },
+    {
+      "section": 6,
+      "row_number": 12,
+      "seat_states": "SSSSTSTTSTTTTGTSSS-S"
+    },
+    {
+      "section": 6,
+      "row_number": 13,
+      "seat_states": "STTSSSSTTSSSSSSSSTTS"
+    },
+    {
+      "section": 6,
+      "row_number": 14,
+      "seat_states": "SS-STSSSSTSTSSSSTSTG"
+    },
+    {
+      "section": 6,
+      "row_number": 15,
+      "seat_states": "S-SSSSSSTST-SS-STTST"
+    },
+    {
+      "section": 6,
+      "row_number": 16,
+      "seat_states": "TGTSTTTTTTGTTTTTSTSS"
+    },
+    {
+      "section": 6,
+      "row_number": 17,
+      "seat_states": "GSSSTTSSTTSSSTTTSSST"
+    },
+    {
+      "section": 6,
+      "row_number": 18,
+      "seat_states": "SS-SSTSTT-STSTSSTTST"
+    },
+    {
+      "section": 6,
+      "row_number": 19,
+      "seat_states": "-TTSGGSTSTTSSTSTGTST"
+    },
+    {
+      "section": 6,
+      "row_number": 20,
+      "seat_states": "-SSSTTSTSTSTSSTTS-TT"
+    },
+    {
+      "section": 6,
+      "row_number": 21,
+      "seat_states": "TTGSTSTSSTTSSTTT-TSS"
+    },
+    {
+      "section": 6,
+      "row_number": 22,
+      "seat_states": "-TT-G-T-SGTTSSGSTSTS"
+    },
+    {
+      "section": 6,
+      "row_number": 23,
+      "seat_states": "STTTTTSSTSGTSSST-S-S"
+    },
+    {
+      "section": 6,
+      "row_number": 24,
+      "seat_states": "GGS-SGSSTSGSSSTTSSTS"
+    },
+    {
+      "section": 7,
+      "row_number": 1,
+      "seat_states": "-TTTSTSTTSSTG-TTTSTT"
+    },
+    {
+      "section": 7,
+      "row_number": 2,
+      "seat_states": "TTSTTTGSSTSSTTTTTSTT"
+    },
+    {
+      "section": 7,
+      "row_number": 3,
+      "seat_states": "TSTSTTTG-TTTTTSTSTTT"
+    },
+    {
+      "section": 7,
+      "row_number": 4,
+      "seat_states": "STTSSTTTTTTTTSTT-TTT"
+    },
+    {
+      "section": 7,
+      "row_number": 5,
+      "seat_states": "STSTTTTTS-TTTGTTTTTG"
+    },
+    {
+      "section": 7,
+      "row_number": 6,
+      "seat_states": "STTS-TTTTTSTTTTSTTTT"
+    },
+    {
+      "section": 7,
+      "row_number": 7,
+      "seat_states": "TSTTSSTSTTSSTTTTSTTS"
+    },
+    {
+      "section": 7,
+      "row_number": 8,
+      "seat_states": "STTTSTTSSS-TTS-TSSTT"
+    },
+    {
+      "section": 7,
+      "row_number": 9,
+      "seat_states": "STTSTTTSSTST-TTTTTST"
+    },
+    {
+      "section": 7,
+      "row_number": 10,
+      "seat_states": "STSSTSSS-TTSSTTTTTTT"
+    },
+    {
+      "section": 7,
+      "row_number": 11,
+      "seat_states": "TGST-TTTSTSTTTSSTTT-"
+    },
+    {
+      "section": 7,
+      "row_number": 12,
+      "seat_states": "TTSGSGTTTTTSTTTTTTST"
+    },
+    {
+      "section": 7,
+      "row_number": 13,
+      "seat_states": "TTSTSSTGSTTTTTT-STST"
+    },
+    {
+      "section": 7,
+      "row_number": 14,
+      "seat_states": "TTSTSTSTSTSTTTSTGTTT"
+    },
+    {
+      "section": 7,
+      "row_number": 15,
+      "seat_states": "STS-GTSSSSSSTTSTSGTS"
+    },
+    {
+      "section": 7,
+      "row_number": 16,
+      "seat_states": "TSTSTTSTSTTTTTT-TSST"
+    },
+    {
+      "section": 7,
+      "row_number": 17,
+      "seat_states": "TSTSTTSTTSTTTTTTGTTT"
+    },
+    {
+      "section": 7,
+      "row_number": 18,
+      "seat_states": "TTSSTTTTTSSTTSSSTTTT"
+    },
+    {
+      "section": 7,
+      "row_number": 19,
+      "seat_states": "TTTSTSTSSTTTTTSTGTST"
+    },
+    {
+      "section": 7,
+      "row_number": 20,
+      "seat_states": "SSSTGTTTGTGSTSTTTGTT"
+    },
+    {
+      "section": 7,
+      "row_number": 21,
+      "seat_states": "GSSTTTSSSTTGTTTTTSST"
+    },
+    {
+      "section": 7,
+      "row_number": 22,
+      "seat_states": "STTTSTTTTTTSSGTSSTTT"
+    },
+    {
+      "section": 7,
+      "row_number": 23,
+      "seat_states": "TTTSTSTS-TSTSSSSTSST"
+    },
+    {
+      "section": 7,
+      "row_number": 24,
+      "seat_states": "TTSTTTSGTTGSTSTTTTST"
+    },
+    {
+      "section": 8,
+      "row_number": 1,
+      "seat_states": "---TTSTSTTT-GS-TTTTG"
+    },
+    {
+      "section": 8,
+      "row_number": 2,
+      "seat_states": "STSGTGTST-TTSSTTSSTT"
+    },
+    {
+      "section": 8,
+      "row_number": 3,
+      "seat_states": "-S-S-TTTTTSTTSTTS-SS"
+    },
+    {
+      "section": 8,
+      "row_number": 4,
+      "seat_states": "SSGSGTTTT-T-SSSTSGTT"
+    },
+    {
+      "section": 8,
+      "row_number": 5,
+      "seat_states": "STTTTTT-STS-TTTTTST-"
+    },
+    {
+      "section": 8,
+      "row_number": 6,
+      "seat_states": "-SSTGTSS-TST-G-STGTS"
+    },
+    {
+      "section": 8,
+      "row_number": 7,
+      "seat_states": "-TSTSTS-SG-S-SS-GSST"
+    },
+    {
+      "section": 8,
+      "row_number": 8,
+      "seat_states": "TSTTTTSTTSTTTTS-TS--"
+    },
+    {
+      "section": 8,
+      "row_number": 9,
+      "seat_states": "ST-TT--TS-TTTT-SSGTS"
+    },
+    {
+      "section": 8,
+      "row_number": 10,
+      "seat_states": "TTTSTT--TTTTSSTTTT-S"
+    },
+    {
+      "section": 8,
+      "row_number": 11,
+      "seat_states": "TTTTTTTTTS-STTTTTTST"
+    },
+    {
+      "section": 8,
+      "row_number": 12,
+      "seat_states": "T-TTTTTSSS-TTTTTGTTT"
+    },
+    {
+      "section": 8,
+      "row_number": 13,
+      "seat_states": "TSSSTTT-GSSTTSST-T-T"
+    },
+    {
+      "section": 8,
+      "row_number": 14,
+      "seat_states": "ST-STS-ST-SSSSTT-TTS"
+    },
+    {
+      "section": 8,
+      "row_number": 15,
+      "seat_states": "T-S-T-TSSTT--S-TTTT-"
+    },
+    {
+      "section": 8,
+      "row_number": 16,
+      "seat_states": "T--SSTTTTTGTS-TSTSST"
+    },
+    {
+      "section": 8,
+      "row_number": 17,
+      "seat_states": "TT-TSS-TSSSTSST---T-"
+    },
+    {
+      "section": 8,
+      "row_number": 18,
+      "seat_states": "SSTSTST-SSTGTSTT-T-S"
+    },
+    {
+      "section": 8,
+      "row_number": 19,
+      "seat_states": "-T-TTTTSSTTTT-TSTSST"
+    },
+    {
+      "section": 8,
+      "row_number": 20,
+      "seat_states": "S-SSTTT-STTTTTT-TSST"
+    },
+    {
+      "section": 8,
+      "row_number": 21,
+      "seat_states": "TTTSTTTS-TSTSTS-TS--"
+    },
+    {
+      "section": 8,
+      "row_number": 22,
+      "seat_states": "TSTTGSTTTTTTSTSTS--T"
+    },
+    {
+      "section": 8,
+      "row_number": 23,
+      "seat_states": "T-TTTTTSTTS-TTGTTGSS"
+    },
+    {
+      "section": 8,
+      "row_number": 24,
+      "seat_states": "TSTGS-SGSTSTTTSSTT-T"
+    },
+    {
+      "section": 9,
+      "row_number": 1,
+      "seat_states": "STTTTSGTTTTTSSTSTSTT"
+    },
+    {
+      "section": 9,
+      "row_number": 2,
+      "seat_states": "TGTSSTTTTTSSSTSTSTTS"
+    },
+    {
+      "section": 9,
+      "row_number": 3,
+      "seat_states": "G-STTTTSSSTTSTTSSSSS"
+    },
+    {
+      "section": 9,
+      "row_number": 4,
+      "seat_states": "TTSTTTSTSTSTTSTTTSTT"
+    },
+    {
+      "section": 9,
+      "row_number": 5,
+      "seat_states": "STSSTTSSTTTSSTSTTTS-"
+    },
+    {
+      "section": 9,
+      "row_number": 6,
+      "seat_states": "GSSSGTTTTTTTSTSSTSTS"
+    },
+    {
+      "section": 9,
+      "row_number": 7,
+      "seat_states": "SSSTGGSTSTTTTGSSSSTT"
+    },
+    {
+      "section": 9,
+      "row_number": 8,
+      "seat_states": "TTSSSTSGTSSTTTTSSTGT"
+    },
+    {
+      "section": 9,
+      "row_number": 9,
+      "seat_states": "TTTSTGTGTSTSGTTSTSTT"
+    },
+    {
+      "section": 9,
+      "row_number": 10,
+      "seat_states": "TTGTTTTTTTSSTGSTSSTS"
+    },
+    {
+      "section": 9,
+      "row_number": 11,
+      "seat_states": "TSSSSSSSSSTTTTSTSSTS"
+    },
+    {
+      "section": 9,
+      "row_number": 12,
+      "seat_states": "TSSSTSTTTTTTTSTTGSTT"
+    },
+    {
+      "section": 9,
+      "row_number": 13,
+      "seat_states": "TSTTSSTTTSGSTSTTTSST"
+    },
+    {
+      "section": 9,
+      "row_number": 14,
+      "seat_states": "TTTTSTTTSSTSSTTSSTSS"
+    },
+    {
+      "section": 9,
+      "row_number": 15,
+      "seat_states": "SSTTSTSTTTSSTSSTTTST"
+    },
+    {
+      "section": 9,
+      "row_number": 16,
+      "seat_states": "TSSTGTTTSTSSSTTTTSTT"
+    },
+    {
+      "section": 9,
+      "row_number": 17,
+      "seat_states": "TSTSSTTSTGTSSTSTTTSS"
+    },
+    {
+      "section": 9,
+      "row_number": 18,
+      "seat_states": "TGTGSTSSTTTTGSTSTSST"
+    },
+    {
+      "section": 9,
+      "row_number": 19,
+      "seat_states": "TSSSTTSSGTTSTTTTTTST"
+    },
+    {
+      "section": 9,
+      "row_number": 20,
+      "seat_states": "TGSTTTTSTTTTSSSTTTTS"
+    },
+    {
+      "section": 9,
+      "row_number": 21,
+      "seat_states": "TTTSTTSTTTGT-SSSSTGS"
+    },
+    {
+      "section": 9,
+      "row_number": 22,
+      "seat_states": "TTSTSTTSTSSGTTTSTSTS"
+    },
+    {
+      "section": 9,
+      "row_number": 23,
+      "seat_states": "GSTTTTTTTTTTSTTTSTGT"
+    },
+    {
+      "section": 9,
+      "row_number": 24,
+      "seat_states": "SS-TTTSSTTSTTS-TTTTT"
+    },
+    {
+      "section": 10,
+      "row_number": 1,
+      "seat_states": "TSTSSTTTTGSGTSTSTSTS"
+    },
+    {
+      "section": 10,
+      "row_number": 2,
+      "seat_states": "TTTTTTSSGSSSTSSSTSST"
+    },
+    {
+      "section": 10,
+      "row_number": 3,
+      "seat_states": "TGTSSTTTT-TTTSTTS-TS"
+    },
+    {
+      "section": 10,
+      "row_number": 4,
+      "seat_states": "SSTSTTS-TSSSTST-TTTT"
+    },
+    {
+      "section": 10,
+      "row_number": 5,
+      "seat_states": "TTTSSSSTTTGT-STSSSTT"
+    },
+    {
+      "section": 10,
+      "row_number": 6,
+      "seat_states": "TTSTSTTTTTSSSTSSSTTS"
+    },
+    {
+      "section": 10,
+      "row_number": 7,
+      "seat_states": "TSTTSTSSTSTTTSSTTSTT"
+    },
+    {
+      "section": 10,
+      "row_number": 8,
+      "seat_states": "TSSTSTT-TT-TTGGTGSSG"
+    },
+    {
+      "section": 10,
+      "row_number": 9,
+      "seat_states": "STSTSSSTSTT-TSSSTTTS"
+    },
+    {
+      "section": 10,
+      "row_number": 10,
+      "seat_states": "TSTTGSTSSSTTTTTT-TGS"
+    },
+    {
+      "section": 10,
+      "row_number": 11,
+      "seat_states": "STTTSTSTSGTTT-STT-TS"
+    },
+    {
+      "section": 10,
+      "row_number": 12,
+      "seat_states": "GTTSSTSTSSTTTTSSTTSG"
+    },
+    {
+      "section": 10,
+      "row_number": 13,
+      "seat_states": "TSSSTSTSTTSSTTTGGTST"
+    },
+    {
+      "section": 10,
+      "row_number": 14,
+      "seat_states": "STTGSSTTSSTSTSSTT-TT"
+    },
+    {
+      "section": 10,
+      "row_number": 15,
+      "seat_states": "TT-TGTSSS-TSS-ST-TTT"
+    },
+    {
+      "section": 10,
+      "row_number": 16,
+      "seat_states": "SGTTSTTTTSTSSTS-TSSG"
+    },
+    {
+      "section": 10,
+      "row_number": 17,
+      "seat_states": "ST-TSTGSSTTTGTSTTSTS"
+    },
+    {
+      "section": 10,
+      "row_number": 18,
+      "seat_states": "SGT-TSS-TTT--SSSTTTS"
+    },
+    {
+      "section": 10,
+      "row_number": 19,
+      "seat_states": "SSSSTTTSSTTGTTTSTTSG"
+    },
+    {
+      "section": 10,
+      "row_number": 20,
+      "seat_states": "TSSSSTTTTTSSTTTT--SS"
+    },
+    {
+      "section": 10,
+      "row_number": 21,
+      "seat_states": "TSTSTSSSSSTTTTGGSTGT"
+    },
+    {
+      "section": 10,
+      "row_number": 22,
+      "seat_states": "STTTT-TTTTTSTTTSTTTS"
+    },
+    {
+      "section": 10,
+      "row_number": 23,
+      "seat_states": "-STTSGSSTTTSTSTSS-ST"
+    },
+    {
+      "section": 10,
+      "row_number": 24,
+      "seat_states": "STSSSSSTSSTSSSSSGSTS"
+    },
+    {
+      "section": 11,
+      "row_number": 1,
+      "seat_states": "-SG-SSSTGSTSSSTSSSTS"
+    },
+    {
+      "section": 11,
+      "row_number": 2,
+      "seat_states": "TGTTTSTTSGTSGTTTSSST"
+    },
+    {
+      "section": 11,
+      "row_number": 3,
+      "seat_states": "TTTTSTSST-TSTTSSTTTT"
+    },
+    {
+      "section": 11,
+      "row_number": 4,
+      "seat_states": "STSTSSTSSSSTSST---TS"
+    },
+    {
+      "section": 11,
+      "row_number": 5,
+      "seat_states": "GTTSTSTSSTTSTSTSGSTT"
+    },
+    {
+      "section": 11,
+      "row_number": 6,
+      "seat_states": "ST-SSTSTS-TTSTSSTTTS"
+    },
+    {
+      "section": 11,
+      "row_number": 7,
+      "seat_states": "TSSTSSTTTSGSSSGSTTS-"
+    },
+    {
+      "section": 11,
+      "row_number": 8,
+      "seat_states": "SSGSSTTTSSTSS-S--SST"
+    },
+    {
+      "section": 11,
+      "row_number": 9,
+      "seat_states": "SSTGTTTSSGTTTTSSSTTS"
+    },
+    {
+      "section": 11,
+      "row_number": 10,
+      "seat_states": "TSSTSTSTSSSSTGSSTTTT"
+    },
+    {
+      "section": 11,
+      "row_number": 11,
+      "seat_states": "SSS-G-TSSTGTSSSSSTTS"
+    },
+    {
+      "section": 11,
+      "row_number": 12,
+      "seat_states": "STT-TSGSTTGSSTSSTSTT"
+    },
+    {
+      "section": 11,
+      "row_number": 13,
+      "seat_states": "TTSSTTTGTTSTTTTTTT-S"
+    },
+    {
+      "section": 11,
+      "row_number": 14,
+      "seat_states": "TGSTGS-STS-STTTTTSSS"
+    },
+    {
+      "section": 11,
+      "row_number": 15,
+      "seat_states": "TSSSSTTSTSTTTGSTTSTS"
+    },
+    {
+      "section": 11,
+      "row_number": 16,
+      "seat_states": "TSSSTGSTTGTGTTTT-TSS"
+    },
+    {
+      "section": 11,
+      "row_number": 17,
+      "seat_states": "-STSSTTSSTSTTST-TTTS"
+    },
+    {
+      "section": 11,
+      "row_number": 18,
+      "seat_states": "STTTTSTSSTTTSTTTSTTS"
+    },
+    {
+      "section": 11,
+      "row_number": 19,
+      "seat_states": "TST-TS-TSTSSSSTTTSST"
+    },
+    {
+      "section": 11,
+      "row_number": 20,
+      "seat_states": "SSSTTTTTSTSSSTTSSSSS"
+    },
+    {
+      "section": 11,
+      "row_number": 21,
+      "seat_states": "TSS-SST-SGTT-T-GTTTG"
+    },
+    {
+      "section": 11,
+      "row_number": 22,
+      "seat_states": "STSSTGSSSST-TSSTTTSS"
+    },
+    {
+      "section": 11,
+      "row_number": 23,
+      "seat_states": "SSTTT-GSTGST-SSTTTTT"
+    },
+    {
+      "section": 11,
+      "row_number": 24,
+      "seat_states": "TGSTGTTSTTSTTT-STSG-"
+    },
+    {
+      "section": 12,
+      "row_number": 1,
+      "seat_states": "STSTTTSSSSSSSTTSGSSS"
+    },
+    {
+      "section": 12,
+      "row_number": 2,
+      "seat_states": "TSSSTSTSTSSTTTTTSTTT"
+    },
+    {
+      "section": 12,
+      "row_number": 3,
+      "seat_states": "STSGTSSTSSTSTSSTSTTS"
+    },
+    {
+      "section": 12,
+      "row_number": 4,
+      "seat_states": "TSTS-TTSTSSTTSTSSTTT"
+    },
+    {
+      "section": 12,
+      "row_number": 5,
+      "seat_states": "GTTTSTTSTSSTTTTSSTST"
+    },
+    {
+      "section": 12,
+      "row_number": 6,
+      "seat_states": "TSSSSSTSGSSSTSTTTTST"
+    },
+    {
+      "section": 12,
+      "row_number": 7,
+      "seat_states": "TSSTGSSST-TSGSTTTSSS"
+    },
+    {
+      "section": 12,
+      "row_number": 8,
+      "seat_states": "TSTSSSSGSGSGSTSTSTTS"
+    },
+    {
+      "section": 12,
+      "row_number": 9,
+      "seat_states": "S-STSTSSSSSTSTSSSTST"
+    },
+    {
+      "section": 12,
+      "row_number": 10,
+      "seat_states": "TTTSGTGTTTSTSSTSTSGT"
+    },
+    {
+      "section": 12,
+      "row_number": 11,
+      "seat_states": "SGSTSSSSSSSSTTSSTSTT"
+    },
+    {
+      "section": 12,
+      "row_number": 12,
+      "seat_states": "TTGGTSTSTTGSGTSTSTGT"
+    },
+    {
+      "section": 12,
+      "row_number": 13,
+      "seat_states": "STTTSTSSSSSSSTSSGS-S"
+    },
+    {
+      "section": 12,
+      "row_number": 14,
+      "seat_states": "STSTSSGTTSSTSSSTTSTS"
+    },
+    {
+      "section": 12,
+      "row_number": 15,
+      "seat_states": "STTSTSTSSSTSSSSSGTTG"
+    },
+    {
+      "section": 12,
+      "row_number": 16,
+      "seat_states": "STGTTTTTTSTSTTSTTTSS"
+    },
+    {
+      "section": 12,
+      "row_number": 17,
+      "seat_states": "SSTGSTTSTSTTTTTT-GSG"
+    },
+    {
+      "section": 12,
+      "row_number": 18,
+      "seat_states": "-STSSSSSSSSTGSSTTGSS"
+    },
+    {
+      "section": 12,
+      "row_number": 19,
+      "seat_states": "STGTSSSSGTSSSTTTTGST"
+    },
+    {
+      "section": 12,
+      "row_number": 20,
+      "seat_states": "STTTTTTTTTGTSTTGTTTS"
+    },
+    {
+      "section": 12,
+      "row_number": 21,
+      "seat_states": "STTSTTTSSSTSGSTSTSTS"
+    },
+    {
+      "section": 12,
+      "row_number": 22,
+      "seat_states": "STTTSTSTTSSSTTSSGTTS"
+    },
+    {
+      "section": 12,
+      "row_number": 23,
+      "seat_states": "GSSTGSSSSTSTS-STSSTT"
+    },
+    {
+      "section": 12,
+      "row_number": 24,
+      "seat_states": "SSTSTSTTTTTTSSTSSSTS"
+    },
+    {
+      "section": 13,
+      "row_number": 1,
+      "seat_states": "SSSTSSSSSTSSTTSSGTTS"
+    },
+    {
+      "section": 13,
+      "row_number": 2,
+      "seat_states": "GSSSTGGTSSSSSSSTTSST"
+    },
+    {
+      "section": 13,
+      "row_number": 3,
+      "seat_states": "TTTTTSSTSTSSTTTSSSTS"
+    },
+    {
+      "section": 13,
+      "row_number": 4,
+      "seat_states": "TTTSSTSTTSTTTTSTTTTT"
+    },
+    {
+      "section": 13,
+      "row_number": 5,
+      "seat_states": "GTTTSSSTTGS-TSSTTSTT"
+    },
+    {
+      "section": 13,
+      "row_number": 6,
+      "seat_states": "STSSSSSTTTSTSTTGSSTS"
+    },
+    {
+      "section": 13,
+      "row_number": 7,
+      "seat_states": "STTGTGTSTSGTTSSTTSTS"
+    },
+    {
+      "section": 13,
+      "row_number": 8,
+      "seat_states": "SSTTSSGTTTTGTGTTSTSS"
+    },
+    {
+      "section": 13,
+      "row_number": 9,
+      "seat_states": "SSTSSSSTSTSTTTTTTTTG"
+    },
+    {
+      "section": 13,
+      "row_number": 10,
+      "seat_states": "SSSTTGSTTSGSSSTGSSSS"
+    },
+    {
+      "section": 13,
+      "row_number": 11,
+      "seat_states": "SSTSSSSGSSTSSTSSTTST"
+    },
+    {
+      "section": 13,
+      "row_number": 12,
+      "seat_states": "SSSSTSTSSTSSSSSTSSGT"
+    },
+    {
+      "section": 13,
+      "row_number": 13,
+      "seat_states": "GSSSTTTTSSSSSSTSSSTS"
+    },
+    {
+      "section": 13,
+      "row_number": 14,
+      "seat_states": "SSTSTSSGSTTSSSSSSSST"
+    },
+    {
+      "section": 13,
+      "row_number": 15,
+      "seat_states": "-STGTTSSTSTTSTSSSSTS"
+    },
+    {
+      "section": 13,
+      "row_number": 16,
+      "seat_states": "TTSSSTTTSSTTTSSSTSTS"
+    },
+    {
+      "section": 13,
+      "row_number": 17,
+      "seat_states": "SSSTTSSGGTTTTTTSTSSS"
+    },
+    {
+      "section": 13,
+      "row_number": 18,
+      "seat_states": "STGSTTTSSTTSTGSSTSSS"
+    },
+    {
+      "section": 13,
+      "row_number": 19,
+      "seat_states": "TTTSSSSTSTSGGTTSGS-T"
+    },
+    {
+      "section": 13,
+      "row_number": 20,
+      "seat_states": "SSTTTSSSTSGSSSTGTGST"
+    },
+    {
+      "section": 13,
+      "row_number": 21,
+      "seat_states": "TSTSSSTSSSSSSSTGTGSS"
+    },
+    {
+      "section": 13,
+      "row_number": 22,
+      "seat_states": "SSGSSTSSTTTTTTGSTGTT"
+    },
+    {
+      "section": 13,
+      "row_number": 23,
+      "seat_states": "STSTSSTSTSSTSTSSSSSS"
+    },
+    {
+      "section": 13,
+      "row_number": 24,
+      "seat_states": "GTGSSTSTSTSSTSSSG-TS"
+    },
+    {
+      "section": 14,
+      "row_number": 1,
+      "seat_states": "TSTSTTSTTTTSTTTTSST-"
+    },
+    {
+      "section": 14,
+      "row_number": 2,
+      "seat_states": "TTSSTTTTSSTTTTTSSTST"
+    },
+    {
+      "section": 14,
+      "row_number": 3,
+      "seat_states": "TGSSTTSSSTTSGSTTTSTT"
+    },
+    {
+      "section": 14,
+      "row_number": 4,
+      "seat_states": "STSTTTTTTTSSTTTSTT-T"
+    },
+    {
+      "section": 14,
+      "row_number": 5,
+      "seat_states": "TTTGTTTTSSTTTSSSTSTT"
+    },
+    {
+      "section": 14,
+      "row_number": 6,
+      "seat_states": "SSSSSTGTSTSTTTSSTSTT"
+    },
+    {
+      "section": 14,
+      "row_number": 7,
+      "seat_states": "STTSGTGTTSSTTTTSTTTT"
+    },
+    {
+      "section": 14,
+      "row_number": 8,
+      "seat_states": "TTTTTTSTTSSTSTTTTTGS"
+    },
+    {
+      "section": 14,
+      "row_number": 9,
+      "seat_states": "SGST-TT-TSTSTTSSTGST"
+    },
+    {
+      "section": 14,
+      "row_number": 10,
+      "seat_states": "STTTSSTSSTTT-TTTTS-T"
+    },
+    {
+      "section": 14,
+      "row_number": 11,
+      "seat_states": "TTTTSSSSS-STTTTGTTTT"
+    },
+    {
+      "section": 14,
+      "row_number": 12,
+      "seat_states": "STTTSTTSTTGSTTTTTSTT"
+    },
+    {
+      "section": 14,
+      "row_number": 13,
+      "seat_states": "STSTTTTSTTTSTTTSTTS-"
+    },
+    {
+      "section": 14,
+      "row_number": 14,
+      "seat_states": "STTTTTTTTT-TTTTTGSTS"
+    },
+    {
+      "section": 14,
+      "row_number": 15,
+      "seat_states": "SSSGTTTTGTTTTSSTSTTG"
+    },
+    {
+      "section": 14,
+      "row_number": 16,
+      "seat_states": "STTTTTSSTTTSSTTTTSTS"
+    },
+    {
+      "section": 14,
+      "row_number": 17,
+      "seat_states": "TTTTTTTSTTSTTTS-SSTS"
+    },
+    {
+      "section": 14,
+      "row_number": 18,
+      "seat_states": "TTGTTTTTTTSTSSTTTTST"
+    },
+    {
+      "section": 14,
+      "row_number": 19,
+      "seat_states": "TGTSTTTSTTTTTSSSGGST"
+    },
+    {
+      "section": 14,
+      "row_number": 20,
+      "seat_states": "-TSTTTTTTTTSSSTTTTTT"
+    },
+    {
+      "section": 14,
+      "row_number": 21,
+      "seat_states": "TSTTGSSSSTSTTSSGTSTS"
+    },
+    {
+      "section": 14,
+      "row_number": 22,
+      "seat_states": "TSSTTT-TSGGSTSTT-TTT"
+    },
+    {
+      "section": 14,
+      "row_number": 23,
+      "seat_states": "TTTTTTTTSTSTGSTSTSST"
+    },
+    {
+      "section": 14,
+      "row_number": 24,
+      "seat_states": "TSSTTTSTTTTTTTSSTT-T"
+    },
+    {
+      "section": 15,
+      "row_number": 1,
+      "seat_states": "TTTTTSTS-STSTSTSSTTT"
+    },
+    {
+      "section": 15,
+      "row_number": 2,
+      "seat_states": "--TTSGSSSTG-TSST-TTT"
+    },
+    {
+      "section": 15,
+      "row_number": 3,
+      "seat_states": "TSTSSTTT-TGTTTTTTTST"
+    },
+    {
+      "section": 15,
+      "row_number": 4,
+      "seat_states": "TTTTS--TSTTTTTSTTTTT"
+    },
+    {
+      "section": 15,
+      "row_number": 5,
+      "seat_states": "TTTSTTTTT--TTTST-T-T"
+    },
+    {
+      "section": 15,
+      "row_number": 6,
+      "seat_states": "TTSTTSSSTTG-TTTS-GTT"
+    },
+    {
+      "section": 15,
+      "row_number": 7,
+      "seat_states": "TTSTTSTTGSSSTTS-TTTT"
+    },
+    {
+      "section": 15,
+      "row_number": 8,
+      "seat_states": "STTTTTSTGTSSGTGTTTST"
+    },
+    {
+      "section": 15,
+      "row_number": 9,
+      "seat_states": "STSTTTS-TG-GTTSS--TG"
+    },
+    {
+      "section": 15,
+      "row_number": 10,
+      "seat_states": "TTTGSTSGGTSTTSSSTSST"
+    },
+    {
+      "section": 15,
+      "row_number": 11,
+      "seat_states": "TTT-SSTTTSST-T-TTTTT"
+    },
+    {
+      "section": 15,
+      "row_number": 12,
+      "seat_states": "SSTSTTSSTGTT-STTSTTT"
+    },
+    {
+      "section": 15,
+      "row_number": 13,
+      "seat_states": "SSS-TSSTTTGTTTTSSSSS"
+    },
+    {
+      "section": 15,
+      "row_number": 14,
+      "seat_states": "GTTSTST-STSSTSSTTTTT"
+    },
+    {
+      "section": 15,
+      "row_number": 15,
+      "seat_states": "TTTGS-TSTSTT-SGTGSST"
+    },
+    {
+      "section": 15,
+      "row_number": 16,
+      "seat_states": "TTS-S-TSTSTT-TTSSSST"
+    },
+    {
+      "section": 15,
+      "row_number": 17,
+      "seat_states": "TTSSSSSSTTTTTTTTTSST"
+    },
+    {
+      "section": 15,
+      "row_number": 18,
+      "seat_states": "S-TTSTSTTTTTSST-STTT"
+    },
+    {
+      "section": 15,
+      "row_number": 19,
+      "seat_states": "SSGTTSSSTTTGTS-STSST"
+    },
+    {
+      "section": 15,
+      "row_number": 20,
+      "seat_states": "T-TSTTTTTSTTSTSTSS--"
+    },
+    {
+      "section": 15,
+      "row_number": 21,
+      "seat_states": "SS-SSTTTTSTTTSTS-TTS"
+    },
+    {
+      "section": 15,
+      "row_number": 22,
+      "seat_states": "TSSTTSSTSTTSTTSS-TTS"
+    },
+    {
+      "section": 15,
+      "row_number": 23,
+      "seat_states": "TTTTT-SSTSTTTTSSSSTT"
+    },
+    {
+      "section": 15,
+      "row_number": 24,
+      "seat_states": "TSTTTS--GTGTSTSTTTTT"
+    },
+    {
+      "section": 16,
+      "row_number": 1,
+      "seat_states": "SGSSTTSTSSSTTSSSTT-T"
+    },
+    {
+      "section": 16,
+      "row_number": 2,
+      "seat_states": "SSSTTTSGTSSSGTTTGSTS"
+    },
+    {
+      "section": 16,
+      "row_number": 3,
+      "seat_states": "GSS-SSSTSSSTTSTTTSSS"
+    },
+    {
+      "section": 16,
+      "row_number": 4,
+      "seat_states": "STGT-S-STSTTTSSTTTTS"
+    },
+    {
+      "section": 16,
+      "row_number": 5,
+      "seat_states": "TGST-STSS-STTTSTTTST"
+    },
+    {
+      "section": 16,
+      "row_number": 6,
+      "seat_states": "STTTTSGTTTTGSTSSTTTS"
+    },
+    {
+      "section": 16,
+      "row_number": 7,
+      "seat_states": "S-SSTTTSTTTSSTTSTTTT"
+    },
+    {
+      "section": 16,
+      "row_number": 8,
+      "seat_states": "TTTTT-TTTSSSTTTTTT-S"
+    },
+    {
+      "section": 16,
+      "row_number": 9,
+      "seat_states": "STTSSSGTT-SST-GSTSTT"
+    },
+    {
+      "section": 16,
+      "row_number": 10,
+      "seat_states": "SSTSTTTTTTTTTSTTSSTT"
+    },
+    {
+      "section": 16,
+      "row_number": 11,
+      "seat_states": "-TSTTSTTTTSG-TTSSTSS"
+    },
+    {
+      "section": 16,
+      "row_number": 12,
+      "seat_states": "GTTTSTTSTTSTTTTTS-SS"
+    },
+    {
+      "section": 16,
+      "row_number": 13,
+      "seat_states": "TSTTST--T-TS-STSTTTS"
+    },
+    {
+      "section": 16,
+      "row_number": 14,
+      "seat_states": "SSTTSSSTGGSTTSTTSGTT"
+    },
+    {
+      "section": 16,
+      "row_number": 15,
+      "seat_states": "--STSTSTTTSTTTT-T-SS"
+    },
+    {
+      "section": 16,
+      "row_number": 16,
+      "seat_states": "TSTTSTTTSSTSTTSTT-GT"
+    },
+    {
+      "section": 16,
+      "row_number": 17,
+      "seat_states": "STSTSTTTTSSGTSTTTSTT"
+    },
+    {
+      "section": 16,
+      "row_number": 18,
+      "seat_states": "TSTGS-TTT-TS-TTTTSST"
+    },
+    {
+      "section": 16,
+      "row_number": 19,
+      "seat_states": "TTTSSTSSSTSTS-STSTTT"
+    },
+    {
+      "section": 16,
+      "row_number": 20,
+      "seat_states": "STTSTSTTTGTTS-TSTSTS"
+    },
+    {
+      "section": 16,
+      "row_number": 21,
+      "seat_states": "G-TSSTGT-SSSTTTT-TST"
+    },
+    {
+      "section": 16,
+      "row_number": 22,
+      "seat_states": "STSTSGTTTSTGTGTTSTTT"
+    },
+    {
+      "section": 16,
+      "row_number": 23,
+      "seat_states": "TSTSTSTSSTTSTSSSGTTT"
+    },
+    {
+      "section": 16,
+      "row_number": 24,
+      "seat_states": "SGSTTTSTTT-TT-GTSSST"
+    },
+    {
+      "section": 17,
+      "row_number": 1,
+      "seat_states": "TSSTGSTTGSTTSSSSSSTS"
+    },
+    {
+      "section": 17,
+      "row_number": 2,
+      "seat_states": "S--TTSTSSTTTGSSTSTSS"
+    },
+    {
+      "section": 17,
+      "row_number": 3,
+      "seat_states": "TSSTSSTTGTTTSSSTTS-T"
+    },
+    {
+      "section": 17,
+      "row_number": 4,
+      "seat_states": "STSSSTTTSTTTST-S-S-S"
+    },
+    {
+      "section": 17,
+      "row_number": 5,
+      "seat_states": "STTTSTTSTT-TSSSTTSST"
+    },
+    {
+      "section": 17,
+      "row_number": 6,
+      "seat_states": "TSS-SSTTSTTTSTSTTGTS"
+    },
+    {
+      "section": 17,
+      "row_number": 7,
+      "seat_states": "SSGSTSGSSSTSTTSSTSS-"
+    },
+    {
+      "section": 17,
+      "row_number": 8,
+      "seat_states": "TTSGSGTGSSSSSGTT-S-T"
+    },
+    {
+      "section": 17,
+      "row_number": 9,
+      "seat_states": "GGSGSSSTTSSTTSSSTSTT"
+    },
+    {
+      "section": 17,
+      "row_number": 10,
+      "seat_states": "TST-TSTTSTTTTTSTTSSS"
+    },
+    {
+      "section": 17,
+      "row_number": 11,
+      "seat_states": "TTSSS-TSSTSSSTTGSTTT"
+    },
+    {
+      "section": 17,
+      "row_number": 12,
+      "seat_states": "TTTTSTGSSTGSTSTSSTTS"
+    },
+    {
+      "section": 17,
+      "row_number": 13,
+      "seat_states": "TTTSTTSSTS-SSSTTTTST"
+    },
+    {
+      "section": 17,
+      "row_number": 14,
+      "seat_states": "TSSTSTS-TTTTTGTSTSTS"
+    },
+    {
+      "section": 17,
+      "row_number": 15,
+      "seat_states": "--SSTTTSTTST-TSTTGTT"
+    },
+    {
+      "section": 17,
+      "row_number": 16,
+      "seat_states": "SSSTTTTTSTSTTTTTSTTT"
+    },
+    {
+      "section": 17,
+      "row_number": 17,
+      "seat_states": "SGSTT-TSTSTTSTTSSTTT"
+    },
+    {
+      "section": 17,
+      "row_number": 18,
+      "seat_states": "TSSSTSTS-T-TSTSTTSTS"
+    },
+    {
+      "section": 17,
+      "row_number": 19,
+      "seat_states": "GSTGSTSSTTSTTSSTGTTT"
+    },
+    {
+      "section": 17,
+      "row_number": 20,
+      "seat_states": "-T-STSSS-STGTTTTSGTS"
+    },
+    {
+      "section": 17,
+      "row_number": 21,
+      "seat_states": "SGTTTTTSSSSGTSTTSSTT"
+    },
+    {
+      "section": 17,
+      "row_number": 22,
+      "seat_states": "SGTTTTTTT-TTSSSSTSST"
+    },
+    {
+      "section": 17,
+      "row_number": 23,
+      "seat_states": "TTTTTSSTT-SGTTTSTSTS"
+    },
+    {
+      "section": 17,
+      "row_number": 24,
+      "seat_states": "TTTTTTSGTTTTSTTGTTTS"
+    },
+    {
+      "section": 18,
+      "row_number": 1,
+      "seat_states": "STTSTSSSSSSGSG-T-TTS"
+    },
+    {
+      "section": 18,
+      "row_number": 2,
+      "seat_states": "-S-STT-SSTTSTTSTSSSS"
+    },
+    {
+      "section": 18,
+      "row_number": 3,
+      "seat_states": "-TGTS-TGSSSSTSS-GTS-"
+    },
+    {
+      "section": 18,
+      "row_number": 4,
+      "seat_states": "STSSGTTSSS-STSTSS-TT"
+    },
+    {
+      "section": 18,
+      "row_number": 5,
+      "seat_states": "TTST-TSTTTTTSTGSTST-"
+    },
+    {
+      "section": 18,
+      "row_number": 6,
+      "seat_states": "TTSTTSSTTGSTSTTTSGSS"
+    },
+    {
+      "section": 18,
+      "row_number": 7,
+      "seat_states": "GTSSSSSTSSTSTTTTSSTS"
+    },
+    {
+      "section": 18,
+      "row_number": 8,
+      "seat_states": "T-TSTTST-TSTSSGSSSST"
+    },
+    {
+      "section": 18,
+      "row_number": 9,
+      "seat_states": "ST-SSSSSTTTTSTTTT-T-"
+    },
+    {
+      "section": 18,
+      "row_number": 10,
+      "seat_states": "TSTTTTTSSTT-TTTSTTGT"
+    },
+    {
+      "section": 18,
+      "row_number": 11,
+      "seat_states": "TGTSSTSSTSSS-TT-TSTS"
+    },
+    {
+      "section": 18,
+      "row_number": 12,
+      "seat_states": "T-T-STTTTSTT-S--TS--"
+    },
+    {
+      "section": 18,
+      "row_number": 13,
+      "seat_states": "TSTT-STSTTTTSSTGTSST"
+    },
+    {
+      "section": 18,
+      "row_number": 14,
+      "seat_states": "TSSTTS-SGGSTTS-S-STS"
+    },
+    {
+      "section": 18,
+      "row_number": 15,
+      "seat_states": "TS-TTSSTTSTGTTTTTSTT"
+    },
+    {
+      "section": 18,
+      "row_number": 16,
+      "seat_states": "SSTTGSG-TTSTSSTSSTTS"
+    },
+    {
+      "section": 18,
+      "row_number": 17,
+      "seat_states": "TTTTS-SSTSST-ST-GS-T"
+    },
+    {
+      "section": 18,
+      "row_number": 18,
+      "seat_states": "GTSGTGTTTSSTSSS-STSS"
+    },
+    {
+      "section": 18,
+      "row_number": 19,
+      "seat_states": "SGTTSTSSSSSSSSSSTTTT"
+    },
+    {
+      "section": 18,
+      "row_number": 20,
+      "seat_states": "T-TTSST-G-TTTSSSSSST"
+    },
+    {
+      "section": 18,
+      "row_number": 21,
+      "seat_states": "GSTSGSTS-STSTTTST-TS"
+    },
+    {
+      "section": 18,
+      "row_number": 22,
+      "seat_states": "SSTSG-T-SST-SSSSSTTG"
+    },
+    {
+      "section": 18,
+      "row_number": 23,
+      "seat_states": "TTTTSSTSSTTSSTTST-TT"
+    },
+    {
+      "section": 18,
+      "row_number": 24,
+      "seat_states": "TSSTGTTSTGSTST-SST-T"
+    },
+    {
+      "section": 19,
+      "row_number": 1,
+      "seat_states": "STSSTTTTSTTSTTSSS-SS"
+    },
+    {
+      "section": 19,
+      "row_number": 2,
+      "seat_states": "STSTTTTTSTTSTSSSSTSS"
+    },
+    {
+      "section": 19,
+      "row_number": 3,
+      "seat_states": "TT-TTSSGTTSSTTGTSSTT"
+    },
+    {
+      "section": 19,
+      "row_number": 4,
+      "seat_states": "SSSTTSSSTTTTSSSSSSSS"
+    },
+    {
+      "section": 19,
+      "row_number": 5,
+      "seat_states": "TTTGTSTTTSTSSSGGTS-T"
+    },
+    {
+      "section": 19,
+      "row_number": 6,
+      "seat_states": "TTSTSSGS-TGS-STGTSST"
+    },
+    {
+      "section": 19,
+      "row_number": 7,
+      "seat_states": "STSTTTGSGSTSSTTSTSTG"
+    },
+    {
+      "section": 19,
+      "row_number": 8,
+      "seat_states": "SSTGTTSSSSTTT-SSTSTS"
+    },
+    {
+      "section": 19,
+      "row_number": 9,
+      "seat_states": "-SSGTTSSSSTTSSTTTGTS"
+    },
+    {
+      "section": 19,
+      "row_number": 10,
+      "seat_states": "-SSTSTTTTSTTTSTSSSTS"
+    },
+    {
+      "section": 19,
+      "row_number": 11,
+      "seat_states": "-TTSSSTTSSSGTTSTSSTT"
+    },
+    {
+      "section": 19,
+      "row_number": 12,
+      "seat_states": "TS-SSTSTTGTSSTSSSSSG"
+    },
+    {
+      "section": 19,
+      "row_number": 13,
+      "seat_states": "TSGSSSSSTSTSTSS-STST"
+    },
+    {
+      "section": 19,
+      "row_number": 14,
+      "seat_states": "T--GTSTGSSSSSSSTSSST"
+    },
+    {
+      "section": 19,
+      "row_number": 15,
+      "seat_states": "TTSTSSTSTTSTSSSSSSTT"
+    },
+    {
+      "section": 19,
+      "row_number": 16,
+      "seat_states": "TSSTSTSTSTTSTSTSSTGS"
+    },
+    {
+      "section": 19,
+      "row_number": 17,
+      "seat_states": "GTTTSSSSTTSTS-T-SSTT"
+    },
+    {
+      "section": 19,
+      "row_number": 18,
+      "seat_states": "TSTST-TSSS-SSSTS-TSG"
+    },
+    {
+      "section": 19,
+      "row_number": 19,
+      "seat_states": "TSS-TSTSTTS-SS-TSSSS"
+    },
+    {
+      "section": 19,
+      "row_number": 20,
+      "seat_states": "SSS-TTTSGTTGSSSS-GSS"
+    },
+    {
+      "section": 19,
+      "row_number": 21,
+      "seat_states": "STTSTGTTSTTTT-SGSGT-"
+    },
+    {
+      "section": 19,
+      "row_number": 22,
+      "seat_states": "GTTSSSTSTTTSTGS--TST"
+    },
+    {
+      "section": 19,
+      "row_number": 23,
+      "seat_states": "TTTSSGTTS-STTSTSSTTT"
+    },
+    {
+      "section": 19,
+      "row_number": 24,
+      "seat_states": "GTTGTTTTTSTSSTTSTSSG"
+    },
+    {
+      "section": 20,
+      "row_number": 1,
+      "seat_states": "STTTSSTGSTSTSTT-GGST"
+    },
+    {
+      "section": 20,
+      "row_number": 2,
+      "seat_states": "STTTSTTTTSSTTTTTTTTT"
+    },
+    {
+      "section": 20,
+      "row_number": 3,
+      "seat_states": "TTGSTTSSTTSSTSSTTTST"
+    },
+    {
+      "section": 20,
+      "row_number": 4,
+      "seat_states": "SGTTSTSTTGTSTTGSTSST"
+    },
+    {
+      "section": 20,
+      "row_number": 5,
+      "seat_states": "STSSTSSTTSGSTSTSGSTS"
+    },
+    {
+      "section": 20,
+      "row_number": 6,
+      "seat_states": "STSTTTGSTSSGTSTGSSST"
+    },
+    {
+      "section": 20,
+      "row_number": 7,
+      "seat_states": "STTSSSSSSGTSTTSSTSTT"
+    },
+    {
+      "section": 20,
+      "row_number": 8,
+      "seat_states": "STSSTTGGSSSTSSSSSSST"
+    },
+    {
+      "section": 20,
+      "row_number": 9,
+      "seat_states": "TGSSSTSTTSSSSSSSTSTT"
+    },
+    {
+      "section": 20,
+      "row_number": 10,
+      "seat_states": "-GSTTSTSSTSSSSSTSGSS"
+    },
+    {
+      "section": 20,
+      "row_number": 11,
+      "seat_states": "TSSSGTSSTSTSTSSSSSSS"
+    },
+    {
+      "section": 20,
+      "row_number": 12,
+      "seat_states": "TGTSTTSGGTGTTSSSTS-T"
+    },
+    {
+      "section": 20,
+      "row_number": 13,
+      "seat_states": "TSSSSSSSSSTTSSTSTSSS"
+    },
+    {
+      "section": 20,
+      "row_number": 14,
+      "seat_states": "SSSTSSSSTSTTSTTTSSSS"
+    },
+    {
+      "section": 20,
+      "row_number": 15,
+      "seat_states": "SSSTSTTTTSSSTGSSSTST"
+    },
+    {
+      "section": 20,
+      "row_number": 16,
+      "seat_states": "TTSTTSSTSSSSTGSSSSST"
+    },
+    {
+      "section": 20,
+      "row_number": 17,
+      "seat_states": "SST-TTGSSSSSGSSTTSST"
+    },
+    {
+      "section": 20,
+      "row_number": 18,
+      "seat_states": "SSSG-SSTSTSSSTSSSSST"
+    },
+    {
+      "section": 20,
+      "row_number": 19,
+      "seat_states": "TTTGSSTGSSTSTSTTGTST"
+    },
+    {
+      "section": 20,
+      "row_number": 20,
+      "seat_states": "TGGSSTSS-SSSSTTSSSTS"
+    },
+    {
+      "section": 20,
+      "row_number": 21,
+      "seat_states": "TTTGSGSTSTTTTSSTSSSS"
+    },
+    {
+      "section": 20,
+      "row_number": 22,
+      "seat_states": "TTSTSSTTSSTSTGTGTTGS"
+    },
+    {
+      "section": 20,
+      "row_number": 23,
+      "seat_states": "GSSTGTTSSSTSTTTTSSST"
+    },
+    {
+      "section": 20,
+      "row_number": 24,
+      "seat_states": "TTTSTSSSTTTSSSSTTTSS"
+    },
+    {
+      "section": 21,
+      "row_number": 1,
+      "seat_states": "-TTGGTSTSSSTTSTTSSTT"
+    },
+    {
+      "section": 21,
+      "row_number": 2,
+      "seat_states": "TTTTTTTGSSSTTTTTTTSS"
+    },
+    {
+      "section": 21,
+      "row_number": 3,
+      "seat_states": "STTTTTSSSTGSTTTTTTTT"
+    },
+    {
+      "section": 21,
+      "row_number": 4,
+      "seat_states": "TGTTTTTSTTTTTSSTTTST"
+    },
+    {
+      "section": 21,
+      "row_number": 5,
+      "seat_states": "STTSSTSTSTTTTSTTGTSS"
+    },
+    {
+      "section": 21,
+      "row_number": 6,
+      "seat_states": "STTTTTTTTTSTTSTSSSTT"
+    },
+    {
+      "section": 21,
+      "row_number": 7,
+      "seat_states": "TTTSTTGTSSTGTTTTSTTT"
+    },
+    {
+      "section": 21,
+      "row_number": 8,
+      "seat_states": "TSTSSSSTTSTSSSSTT-TS"
+    },
+    {
+      "section": 21,
+      "row_number": 9,
+      "seat_states": "TTSSSTGSST-TTTTTSSTT"
+    },
+    {
+      "section": 21,
+      "row_number": 10,
+      "seat_states": "TSSTTTTTGSSTTTTSSTTT"
+    },
+    {
+      "section": 21,
+      "row_number": 11,
+      "seat_states": "TSTTGSSTTSTTTTTSTSTS"
+    },
+    {
+      "section": 21,
+      "row_number": 12,
+      "seat_states": "STSTTSTGTSTTTSSTTTSS"
+    },
+    {
+      "section": 21,
+      "row_number": 13,
+      "seat_states": "STTTTTTTTTTTTTTTTTTT"
+    },
+    {
+      "section": 21,
+      "row_number": 14,
+      "seat_states": "TSTTTTSSTSTSTTSTTTTT"
+    },
+    {
+      "section": 21,
+      "row_number": 15,
+      "seat_states": "SSSSSSSSSSSTSGTSTTTT"
+    },
+    {
+      "section": 21,
+      "row_number": 16,
+      "seat_states": "TTTTGTTTGTSTTTTSGTTT"
+    },
+    {
+      "section": 21,
+      "row_number": 17,
+      "seat_states": "STSTTSTGSTSGTSTTTTTS"
+    },
+    {
+      "section": 21,
+      "row_number": 18,
+      "seat_states": "TSTTTTTSTTTTTTTTTTTT"
+    },
+    {
+      "section": 21,
+      "row_number": 19,
+      "seat_states": "SSTSTTTTTSTSTSTSTTST"
+    },
+    {
+      "section": 21,
+      "row_number": 20,
+      "seat_states": "TTTTSTSSSTTSTTTTSTST"
+    },
+    {
+      "section": 21,
+      "row_number": 21,
+      "seat_states": "GSSTGSTSSSSGTTTTTTST"
+    },
+    {
+      "section": 21,
+      "row_number": 22,
+      "seat_states": "STTSSTTGTSSSTSTTTSTS"
+    },
+    {
+      "section": 21,
+      "row_number": 23,
+      "seat_states": "TTTTSGTTSTTTTTSTGSTT"
+    },
+    {
+      "section": 21,
+      "row_number": 24,
+      "seat_states": "TTTTTTTTTTTTSTTSSTTT"
+    }
+  ],
+  "other_levels": [
+    {
+      "label": "Unmapped inventory",
+      "capacity": 7770,
+      "sold": 7223
+    }
+  ],
+  "aisles": [
+    {
+      "aisle": "1-2",
+      "section": 1,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "1-2",
+      "section": 2,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    },
+    {
+      "aisle": "2-3",
+      "section": 2,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "2-3",
+      "section": 3,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    },
+    {
+      "aisle": "3-4",
+      "section": 3,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "3-4",
+      "section": 4,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    },
+    {
+      "aisle": "4-5",
+      "section": 4,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "4-5",
+      "section": 5,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    },
+    {
+      "aisle": "5-6",
+      "section": 5,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "5-6",
+      "section": 6,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    },
+    {
+      "aisle": "6-7",
+      "section": 6,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "6-7",
+      "section": 7,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    },
+    {
+      "aisle": "7-8",
+      "section": 7,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "7-8",
+      "section": 8,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    },
+    {
+      "aisle": "8-9",
+      "section": 8,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "8-9",
+      "section": 9,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    },
+    {
+      "aisle": "9-10",
+      "section": 9,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "9-10",
+      "section": 10,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    },
+    {
+      "aisle": "10-11",
+      "section": 10,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "10-11",
+      "section": 11,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    },
+    {
+      "aisle": "11-12",
+      "section": 11,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "11-12",
+      "section": 12,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    },
+    {
+      "aisle": "12-13",
+      "section": 12,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "12-13",
+      "section": 13,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    },
+    {
+      "aisle": "13-14",
+      "section": 13,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "13-14",
+      "section": 14,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    },
+    {
+      "aisle": "14-15",
+      "section": 14,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "14-15",
+      "section": 15,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    },
+    {
+      "aisle": "15-16",
+      "section": 15,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "15-16",
+      "section": 16,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    },
+    {
+      "aisle": "16-17",
+      "section": 16,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "16-17",
+      "section": 17,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    },
+    {
+      "aisle": "17-18",
+      "section": 17,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "17-18",
+      "section": 18,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    },
+    {
+      "aisle": "18-19",
+      "section": 18,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "18-19",
+      "section": 19,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    },
+    {
+      "aisle": "19-20",
+      "section": 19,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "19-20",
+      "section": 20,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    },
+    {
+      "aisle": "20-21",
+      "section": 20,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "20-21",
+      "section": 21,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    },
+    {
+      "aisle": "21-1",
+      "section": 21,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 1,
+      "seat_last": 8
+    },
+    {
+      "aisle": "21-1",
+      "section": 1,
+      "row_first": 1,
+      "row_last": 12,
+      "seat_first": 9,
+      "seat_last": 16
+    }
+  ],
+  "roles": [
+    {
+      "role": 1,
+      "name": "Wayfinding",
+      "area": "Concourse"
+    },
+    {
+      "role": 2,
+      "name": "Usher",
+      "area": "Seating aisles"
+    },
+    {
+      "role": 3,
+      "name": "Guest services",
+      "area": "Help desks"
+    },
+    {
+      "role": 4,
+      "name": "Ticket scanning",
+      "area": "Entry gates"
+    },
+    {
+      "role": 5,
+      "name": "Entry supervisor",
+      "area": "Gate teams"
+    },
+    {
+      "role": 6,
+      "name": "Concessions",
+      "area": "Food and drink"
+    }
+  ],
+  "map_details": [
+    {
+      "kind": "concourse",
+      "label": "East concourse",
+      "section_first": 7,
+      "section_last": 10,
+      "info": "Stair 4, Level 7"
+    },
+    {
+      "kind": "service",
+      "label": "Big Bad Burger",
+      "section_first": 8,
+      "section_last": 8,
+      "info": "Food & beverage, Loge 8"
+    }
+  ],
+  "people": [
+    {
+      "person": 1,
+      "display_name": "Avery Brooks",
+      "staff_type": "paid",
+      "available_from": "14:00",
+      "available_to": "22:00",
+      "fatigue_pct": 17
+    },
+    {
+      "person": 2,
+      "display_name": "James Reed",
+      "staff_type": "paid",
+      "available_from": "14:00",
+      "available_to": "22:00",
+      "fatigue_pct": 24
+    },
+    {
+      "person": 3,
+      "display_name": "Maya Chen",
+      "staff_type": "paid",
+      "available_from": "14:00",
+      "available_to": "22:00",
+      "fatigue_pct": 31
+    },
+    {
+      "person": 4,
+      "display_name": "Sam Lee",
+      "staff_type": "paid",
+      "available_from": "14:00",
+      "available_to": "22:00",
+      "fatigue_pct": 38
+    },
+    {
+      "person": 5,
+      "display_name": "Luis Ortega",
+      "staff_type": "paid",
+      "available_from": "14:00",
+      "available_to": "22:00",
+      "fatigue_pct": 50
+    },
+    {
+      "person": 6,
+      "display_name": "Riley Park-Washington",
+      "staff_type": "paid",
+      "available_from": "14:00",
+      "available_to": "22:00",
+      "fatigue_pct": 60
+    },
+    {
+      "person": 7,
+      "display_name": "Eli Moore",
+      "staff_type": "volunteer",
+      "available_from": "14:00",
+      "available_to": "22:00",
+      "fatigue_pct": 59
+    },
+    {
+      "person": 8,
+      "display_name": "Nora Patel-Ramanathan",
+      "staff_type": "volunteer",
+      "available_from": "14:00",
+      "available_to": "22:00",
+      "fatigue_pct": 25
+    },
+    {
+      "person": 9,
+      "display_name": "Leila Morgan",
+      "staff_type": "volunteer",
+      "available_from": "14:00",
+      "available_to": "22:00",
+      "fatigue_pct": 73
+    },
+    {
+      "person": 10,
+      "display_name": "Amara Wilson",
+      "staff_type": "volunteer",
+      "available_from": "16:00",
+      "available_to": "22:00",
+      "fatigue_pct": 15
+    },
+    {
+      "person": 11,
+      "display_name": "Theo Dunn",
+      "staff_type": "volunteer",
+      "available_from": "14:00",
+      "available_to": "22:00",
+      "fatigue_pct": 22
+    },
+    {
+      "person": 12,
+      "display_name": "Nia Walker",
+      "staff_type": "volunteer",
+      "available_from": "16:00",
+      "available_to": "21:00",
+      "fatigue_pct": 29
+    },
+    {
+      "person": 13,
+      "display_name": "Noah Ellis",
+      "staff_type": "volunteer",
+      "available_from": "14:00",
+      "available_to": "22:00",
+      "fatigue_pct": 36
+    },
+    {
+      "person": 14,
+      "display_name": "Emi Sato",
+      "staff_type": "volunteer",
+      "available_from": "16:00",
+      "available_to": "22:00",
+      "fatigue_pct": 43
+    },
+    {
+      "person": 15,
+      "display_name": "Isaac Cruz",
+      "staff_type": "volunteer",
+      "available_from": "14:00",
+      "available_to": "21:00",
+      "fatigue_pct": 50
+    },
+    {
+      "person": 16,
+      "display_name": "Zara Hill",
+      "staff_type": "volunteer",
+      "available_from": "16:00",
+      "available_to": "22:00",
+      "fatigue_pct": 57
+    },
+    {
+      "person": 17,
+      "display_name": "Owen Park",
+      "staff_type": "volunteer",
+      "available_from": "14:00",
+      "available_to": "22:00",
+      "fatigue_pct": 64
+    },
+    {
+      "person": 18,
+      "display_name": "Bea Grant",
+      "staff_type": "volunteer",
+      "available_from": "16:00",
+      "available_to": "21:00",
+      "fatigue_pct": 71
+    },
+    {
+      "person": 19,
+      "display_name": "Luca Tran",
+      "staff_type": "volunteer",
+      "available_from": "14:00",
+      "available_to": "22:00",
+      "fatigue_pct": 13
+    },
+    {
+      "person": 20,
+      "display_name": "Nina Walsh",
+      "staff_type": "volunteer",
+      "available_from": "16:00",
+      "available_to": "22:00",
+      "fatigue_pct": 20
+    },
+    {
+      "person": 21,
+      "display_name": "Jay Lin",
+      "staff_type": "volunteer",
+      "available_from": "14:00",
+      "available_to": "21:00",
+      "fatigue_pct": 27
+    },
+    {
+      "person": 22,
+      "display_name": "Pia Rossi",
+      "staff_type": "volunteer",
+      "available_from": "16:00",
+      "available_to": "22:00",
+      "fatigue_pct": 34
+    },
+    {
+      "person": 23,
+      "display_name": "Omar Khan",
+      "staff_type": "volunteer",
+      "available_from": "14:00",
+      "available_to": "22:00",
+      "fatigue_pct": 41
+    },
+    {
+      "person": 24,
+      "display_name": "Kai Lewis",
+      "staff_type": "volunteer",
+      "available_from": "16:00",
+      "available_to": "21:00",
+      "fatigue_pct": 48
+    },
+    {
+      "person": 25,
+      "display_name": "Farah Ali",
+      "staff_type": "volunteer",
+      "available_from": "14:00",
+      "available_to": "22:00",
+      "fatigue_pct": 55
+    },
+    {
+      "person": 26,
+      "display_name": "Cole Diaz",
+      "staff_type": "volunteer",
+      "available_from": "16:00",
+      "available_to": "22:00",
+      "fatigue_pct": 62
+    },
+    {
+      "person": 27,
+      "display_name": "Ana Silva",
+      "staff_type": "volunteer",
+      "available_from": "14:00",
+      "available_to": "21:00",
+      "fatigue_pct": 69
+    },
+    {
+      "person": 28,
+      "display_name": "Mina Evans",
+      "staff_type": "volunteer",
+      "available_from": "16:00",
+      "available_to": "22:00",
+      "fatigue_pct": 11
+    },
+    {
+      "person": 29,
+      "display_name": "Dev Shah",
+      "staff_type": "volunteer",
+      "available_from": "14:00",
+      "available_to": "22:00",
+      "fatigue_pct": 18
+    },
+    {
+      "person": 30,
+      "display_name": "Quinn Kelly",
+      "staff_type": "volunteer",
+      "available_from": "16:00",
+      "available_to": "21:00",
+      "fatigue_pct": 25
+    },
+    {
+      "person": 31,
+      "display_name": "Jordan Bell",
+      "staff_type": "volunteer",
+      "available_from": "14:00",
+      "available_to": "22:00",
+      "fatigue_pct": 32
+    },
+    {
+      "person": 32,
+      "display_name": "Marina Torres",
+      "staff_type": "volunteer",
+      "available_from": "16:00",
+      "available_to": "22:00",
+      "fatigue_pct": 39
+    },
+    {
+      "person": 33,
+      "display_name": "Alexis Laurent",
+      "staff_type": "volunteer",
+      "available_from": "14:00",
+      "available_to": "21:00",
+      "fatigue_pct": 46
+    },
+    {
+      "person": 34,
+      "display_name": "Erin Kim",
+      "staff_type": "volunteer",
+      "available_from": "16:00",
+      "available_to": "22:00",
+      "fatigue_pct": 53
+    }
+  ],
+  "qualifications": [
+    {
+      "person": 1,
+      "role": 5
+    },
+    {
+      "person": 1,
+      "role": 1
+    },
+    {
+      "person": 1,
+      "role": 2
+    },
+    {
+      "person": 2,
+      "role": 1
+    },
+    {
+      "person": 3,
+      "role": 1
+    },
+    {
+      "person": 3,
+      "role": 3
+    },
+    {
+      "person": 4,
+      "role": 1
+    },
+    {
+      "person": 5,
+      "role": 1
+    },
+    {
+      "person": 5,
+      "role": 2
+    },
+    {
+      "person": 6,
+      "role": 1
+    },
+    {
+      "person": 6,
+      "role": 2
+    },
+    {
+      "person": 7,
+      "role": 1
+    },
+    {
+      "person": 7,
+      "role": 3
+    },
+    {
+      "person": 8,
+      "role": 1
+    },
+    {
+      "person": 8,
+      "role": 2
+    },
+    {
+      "person": 9,
+      "role": 2
+    },
+    {
+      "person": 9,
+      "role": 4
+    },
+    {
+      "person": 10,
+      "role": 2
+    },
+    {
+      "person": 10,
+      "role": 4
+    },
+    {
+      "person": 11,
+      "role": 6
+    },
+    {
+      "person": 11,
+      "role": 2
+    },
+    {
+      "person": 12,
+      "role": 1
+    },
+    {
+      "person": 12,
+      "role": 3
+    },
+    {
+      "person": 13,
+      "role": 2
+    },
+    {
+      "person": 13,
+      "role": 4
+    },
+    {
+      "person": 14,
+      "role": 3
+    },
+    {
+      "person": 14,
+      "role": 5
+    },
+    {
+      "person": 15,
+      "role": 4
+    },
+    {
+      "person": 15,
+      "role": 6
+    },
+    {
+      "person": 16,
+      "role": 5
+    },
+    {
+      "person": 16,
+      "role": 1
+    },
+    {
+      "person": 17,
+      "role": 6
+    },
+    {
+      "person": 17,
+      "role": 2
+    },
+    {
+      "person": 18,
+      "role": 1
+    },
+    {
+      "person": 18,
+      "role": 3
+    },
+    {
+      "person": 19,
+      "role": 2
+    },
+    {
+      "person": 19,
+      "role": 4
+    },
+    {
+      "person": 20,
+      "role": 3
+    },
+    {
+      "person": 20,
+      "role": 5
+    },
+    {
+      "person": 21,
+      "role": 4
+    },
+    {
+      "person": 21,
+      "role": 6
+    },
+    {
+      "person": 22,
+      "role": 5
+    },
+    {
+      "person": 22,
+      "role": 1
+    },
+    {
+      "person": 23,
+      "role": 6
+    },
+    {
+      "person": 23,
+      "role": 2
+    },
+    {
+      "person": 24,
+      "role": 1
+    },
+    {
+      "person": 24,
+      "role": 3
+    },
+    {
+      "person": 25,
+      "role": 2
+    },
+    {
+      "person": 25,
+      "role": 4
+    },
+    {
+      "person": 26,
+      "role": 3
+    },
+    {
+      "person": 26,
+      "role": 5
+    },
+    {
+      "person": 27,
+      "role": 4
+    },
+    {
+      "person": 27,
+      "role": 6
+    },
+    {
+      "person": 28,
+      "role": 5
+    },
+    {
+      "person": 28,
+      "role": 1
+    },
+    {
+      "person": 29,
+      "role": 6
+    },
+    {
+      "person": 29,
+      "role": 2
+    },
+    {
+      "person": 30,
+      "role": 1
+    },
+    {
+      "person": 30,
+      "role": 3
+    },
+    {
+      "person": 31,
+      "role": 2
+    },
+    {
+      "person": 31,
+      "role": 4
+    },
+    {
+      "person": 32,
+      "role": 3
+    },
+    {
+      "person": 32,
+      "role": 5
+    },
+    {
+      "person": 33,
+      "role": 4
+    },
+    {
+      "person": 33,
+      "role": 6
+    },
+    {
+      "person": 34,
+      "role": 5
+    },
+    {
+      "person": 34,
+      "role": 1
+    }
+  ],
+  "posts": [
+    {
+      "post": "A",
+      "name": "Post A",
+      "zone": 1,
+      "role": 1,
+      "location": "Loge 7–8",
+      "x": 201,
+      "y": 502
+    },
+    {
+      "post": "B",
+      "name": "Post B",
+      "zone": 1,
+      "role": 2,
+      "location": "Loge 8–9",
+      "x": 326,
+      "y": 221
+    },
+    {
+      "post": "C",
+      "name": "Post C",
+      "zone": 1,
+      "role": 4,
+      "location": "Loge 9–10",
+      "x": 512,
+      "y": 251
+    }
+  ],
+  "rotations": [
+    {
+      "slot": "A1",
+      "post": "A",
+      "ordinal": 1,
+      "start": "14:00",
+      "end": "16:00"
+    },
+    {
+      "slot": "A2",
+      "post": "A",
+      "ordinal": 2,
+      "start": "16:00",
+      "end": "18:00"
+    },
+    {
+      "slot": "A3",
+      "post": "A",
+      "ordinal": 3,
+      "start": "18:00",
+      "end": "20:00"
+    },
+    {
+      "slot": "A4",
+      "post": "A",
+      "ordinal": 4,
+      "start": "20:00",
+      "end": "22:00"
+    },
+    {
+      "slot": "B1",
+      "post": "B",
+      "ordinal": 1,
+      "start": "18:00",
+      "end": "20:00"
+    },
+    {
+      "slot": "B2",
+      "post": "B",
+      "ordinal": 2,
+      "start": "20:00",
+      "end": "22:00"
+    },
+    {
+      "slot": "C1",
+      "post": "C",
+      "ordinal": 1,
+      "start": "18:00",
+      "end": "20:00"
+    },
+    {
+      "slot": "C2",
+      "post": "C",
+      "ordinal": 2,
+      "start": "20:00",
+      "end": "22:00"
+    }
+  ],
+  "candidates": [
+    {
+      "slot": "A3",
+      "rank": 1,
+      "person": 8,
+      "fit": 98,
+      "source_slot": null,
+      "extra_minutes": 0,
+      "extra_cost_cents": 0
+    },
+    {
+      "slot": "A3",
+      "rank": 2,
+      "person": 5,
+      "fit": 94,
+      "source_slot": "B1",
+      "extra_minutes": 0,
+      "extra_cost_cents": 0
+    },
+    {
+      "slot": "A3",
+      "rank": 3,
+      "person": 6,
+      "fit": 86,
+      "source_slot": null,
+      "extra_minutes": 60,
+      "extra_cost_cents": 3000
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario": "start",
+      "assigned": 4,
+      "required": 6
+    },
+    {
+      "scenario": "placed",
+      "assigned": 4,
+      "required": 8
+    },
+    {
+      "scenario": "before_callout",
+      "assigned": 5,
+      "required": 8
+    },
+    {
+      "scenario": "gap",
+      "assigned": 4,
+      "required": 8
+    },
+    {
+      "scenario": "offered",
+      "assigned": 4,
+      "required": 8
+    },
+    {
+      "scenario": "declined",
+      "assigned": 4,
+      "required": 8
+    },
+    {
+      "scenario": "expired",
+      "assigned": 4,
+      "required": 8
+    },
+    {
+      "scenario": "switched",
+      "assigned": 4,
+      "required": 8
+    },
+    {
+      "scenario": "accepted",
+      "assigned": 5,
+      "required": 8
+    },
+    {
+      "scenario": "transfer",
+      "assigned": 4,
+      "required": 8
+    },
+    {
+      "scenario": "overtime",
+      "assigned": 5,
+      "required": 8
+    }
+  ],
+  "assignments": [
+    {
+      "scenario": "start",
+      "slot": "A1",
+      "person": 2
+    },
+    {
+      "scenario": "start",
+      "slot": "A2",
+      "person": 3
+    },
+    {
+      "scenario": "start",
+      "slot": "A3",
+      "person": 4
+    },
+    {
+      "scenario": "start",
+      "slot": "A4",
+      "person": 7
+    },
+    {
+      "scenario": "start",
+      "slot": "B1",
+      "person": null
+    },
+    {
+      "scenario": "start",
+      "slot": "B2",
+      "person": null
+    },
+    {
+      "scenario": "placed",
+      "slot": "A1",
+      "person": 2
+    },
+    {
+      "scenario": "placed",
+      "slot": "A2",
+      "person": 3
+    },
+    {
+      "scenario": "placed",
+      "slot": "A3",
+      "person": 4
+    },
+    {
+      "scenario": "placed",
+      "slot": "A4",
+      "person": 7
+    },
+    {
+      "scenario": "placed",
+      "slot": "B1",
+      "person": null
+    },
+    {
+      "scenario": "placed",
+      "slot": "B2",
+      "person": null
+    },
+    {
+      "scenario": "placed",
+      "slot": "C1",
+      "person": null
+    },
+    {
+      "scenario": "placed",
+      "slot": "C2",
+      "person": null
+    },
+    {
+      "scenario": "before_callout",
+      "slot": "A1",
+      "person": 2
+    },
+    {
+      "scenario": "before_callout",
+      "slot": "A2",
+      "person": 3
+    },
+    {
+      "scenario": "before_callout",
+      "slot": "A3",
+      "person": 4
+    },
+    {
+      "scenario": "before_callout",
+      "slot": "A4",
+      "person": 7
+    },
+    {
+      "scenario": "before_callout",
+      "slot": "B1",
+      "person": 5
+    },
+    {
+      "scenario": "before_callout",
+      "slot": "B2",
+      "person": null
+    },
+    {
+      "scenario": "before_callout",
+      "slot": "C1",
+      "person": null
+    },
+    {
+      "scenario": "before_callout",
+      "slot": "C2",
+      "person": null
+    },
+    {
+      "scenario": "gap",
+      "slot": "A1",
+      "person": 2
+    },
+    {
+      "scenario": "gap",
+      "slot": "A2",
+      "person": 3
+    },
+    {
+      "scenario": "gap",
+      "slot": "A3",
+      "person": null
+    },
+    {
+      "scenario": "gap",
+      "slot": "A4",
+      "person": 7
+    },
+    {
+      "scenario": "gap",
+      "slot": "B1",
+      "person": 5
+    },
+    {
+      "scenario": "gap",
+      "slot": "B2",
+      "person": null
+    },
+    {
+      "scenario": "gap",
+      "slot": "C1",
+      "person": null
+    },
+    {
+      "scenario": "gap",
+      "slot": "C2",
+      "person": null
+    },
+    {
+      "scenario": "offered",
+      "slot": "A1",
+      "person": 2
+    },
+    {
+      "scenario": "offered",
+      "slot": "A2",
+      "person": 3
+    },
+    {
+      "scenario": "offered",
+      "slot": "A3",
+      "person": null
+    },
+    {
+      "scenario": "offered",
+      "slot": "A4",
+      "person": 7
+    },
+    {
+      "scenario": "offered",
+      "slot": "B1",
+      "person": 5
+    },
+    {
+      "scenario": "offered",
+      "slot": "B2",
+      "person": null
+    },
+    {
+      "scenario": "offered",
+      "slot": "C1",
+      "person": null
+    },
+    {
+      "scenario": "offered",
+      "slot": "C2",
+      "person": null
+    },
+    {
+      "scenario": "declined",
+      "slot": "A1",
+      "person": 2
+    },
+    {
+      "scenario": "declined",
+      "slot": "A2",
+      "person": 3
+    },
+    {
+      "scenario": "declined",
+      "slot": "A3",
+      "person": null
+    },
+    {
+      "scenario": "declined",
+      "slot": "A4",
+      "person": 7
+    },
+    {
+      "scenario": "declined",
+      "slot": "B1",
+      "person": 5
+    },
+    {
+      "scenario": "declined",
+      "slot": "B2",
+      "person": null
+    },
+    {
+      "scenario": "declined",
+      "slot": "C1",
+      "person": null
+    },
+    {
+      "scenario": "declined",
+      "slot": "C2",
+      "person": null
+    },
+    {
+      "scenario": "expired",
+      "slot": "A1",
+      "person": 2
+    },
+    {
+      "scenario": "expired",
+      "slot": "A2",
+      "person": 3
+    },
+    {
+      "scenario": "expired",
+      "slot": "A3",
+      "person": null
+    },
+    {
+      "scenario": "expired",
+      "slot": "A4",
+      "person": 7
+    },
+    {
+      "scenario": "expired",
+      "slot": "B1",
+      "person": 5
+    },
+    {
+      "scenario": "expired",
+      "slot": "B2",
+      "person": null
+    },
+    {
+      "scenario": "expired",
+      "slot": "C1",
+      "person": null
+    },
+    {
+      "scenario": "expired",
+      "slot": "C2",
+      "person": null
+    },
+    {
+      "scenario": "switched",
+      "slot": "A1",
+      "person": 2
+    },
+    {
+      "scenario": "switched",
+      "slot": "A2",
+      "person": 3
+    },
+    {
+      "scenario": "switched",
+      "slot": "A3",
+      "person": null
+    },
+    {
+      "scenario": "switched",
+      "slot": "A4",
+      "person": 7
+    },
+    {
+      "scenario": "switched",
+      "slot": "B1",
+      "person": 5
+    },
+    {
+      "scenario": "switched",
+      "slot": "B2",
+      "person": null
+    },
+    {
+      "scenario": "switched",
+      "slot": "C1",
+      "person": null
+    },
+    {
+      "scenario": "switched",
+      "slot": "C2",
+      "person": null
+    },
+    {
+      "scenario": "accepted",
+      "slot": "A1",
+      "person": 2
+    },
+    {
+      "scenario": "accepted",
+      "slot": "A2",
+      "person": 3
+    },
+    {
+      "scenario": "accepted",
+      "slot": "A3",
+      "person": 8
+    },
+    {
+      "scenario": "accepted",
+      "slot": "A4",
+      "person": 7
+    },
+    {
+      "scenario": "accepted",
+      "slot": "B1",
+      "person": 5
+    },
+    {
+      "scenario": "accepted",
+      "slot": "B2",
+      "person": null
+    },
+    {
+      "scenario": "accepted",
+      "slot": "C1",
+      "person": null
+    },
+    {
+      "scenario": "accepted",
+      "slot": "C2",
+      "person": null
+    },
+    {
+      "scenario": "transfer",
+      "slot": "A1",
+      "person": 2
+    },
+    {
+      "scenario": "transfer",
+      "slot": "A2",
+      "person": 3
+    },
+    {
+      "scenario": "transfer",
+      "slot": "A3",
+      "person": 5
+    },
+    {
+      "scenario": "transfer",
+      "slot": "A4",
+      "person": 7
+    },
+    {
+      "scenario": "transfer",
+      "slot": "B1",
+      "person": null
+    },
+    {
+      "scenario": "transfer",
+      "slot": "B2",
+      "person": null
+    },
+    {
+      "scenario": "transfer",
+      "slot": "C1",
+      "person": null
+    },
+    {
+      "scenario": "transfer",
+      "slot": "C2",
+      "person": null
+    },
+    {
+      "scenario": "overtime",
+      "slot": "A1",
+      "person": 2
+    },
+    {
+      "scenario": "overtime",
+      "slot": "A2",
+      "person": 3
+    },
+    {
+      "scenario": "overtime",
+      "slot": "A3",
+      "person": 6
+    },
+    {
+      "scenario": "overtime",
+      "slot": "A4",
+      "person": 7
+    },
+    {
+      "scenario": "overtime",
+      "slot": "B1",
+      "person": 5
+    },
+    {
+      "scenario": "overtime",
+      "slot": "B2",
+      "person": null
+    },
+    {
+      "scenario": "overtime",
+      "slot": "C1",
+      "person": null
+    },
+    {
+      "scenario": "overtime",
+      "slot": "C2",
+      "person": null
+    }
+  ],
+  "offers": [
+    {
+      "scenario": "offered",
+      "offer_id": "o1",
+      "slot": "A3",
+      "person": 8,
+      "status": "pending"
+    },
+    {
+      "scenario": "declined",
+      "offer_id": "o1",
+      "slot": "A3",
+      "person": 8,
+      "status": "declined"
+    },
+    {
+      "scenario": "expired",
+      "offer_id": "o1",
+      "slot": "A3",
+      "person": 8,
+      "status": "expired"
+    },
+    {
+      "scenario": "switched",
+      "offer_id": "o1",
+      "slot": "A3",
+      "person": 8,
+      "status": "revoked"
+    },
+    {
+      "scenario": "switched",
+      "offer_id": "o2",
+      "slot": "A3",
+      "person": 5,
+      "status": "pending"
+    },
+    {
+      "scenario": "accepted",
+      "offer_id": "o1",
+      "slot": "A3",
+      "person": 8,
+      "status": "accepted"
+    },
+    {
+      "scenario": "transfer",
+      "offer_id": "o1",
+      "slot": "A3",
+      "person": 8,
+      "status": "revoked"
+    },
+    {
+      "scenario": "transfer",
+      "offer_id": "o2",
+      "slot": "A3",
+      "person": 5,
+      "status": "accepted"
+    },
+    {
+      "scenario": "overtime",
+      "offer_id": "o3",
+      "slot": "A3",
+      "person": 6,
+      "status": "accepted"
+    }
+  ],
+  "seat_legend": [
+    {
+      "state": "-",
+      "meaning": "unsold"
+    },
+    {
+      "state": "T",
+      "meaning": "sold, not scanned"
+    },
+    {
+      "state": "G",
+      "meaning": "scanned, not seated"
+    },
+    {
+      "state": "S",
+      "meaning": "seated"
+    }
+  ],
+  "about": {
+    "synthetic": true,
+    "version": 1,
+    "description": "Illustrative local snapshots only. No venue inventory, HR records, location tracking or live offers.",
+    "coordinates": "Logical map px in the unrotated sector camera at 1x, before viewport clipping. X right, Y down. Figma 15631:74679.",
+    "visible_posts": "A post exists in a scenario iff it has assignment rows. Null person means open. Offers never count as coverage.",
+    "seat_states": "Character 1 is seat 1. S is included in scanned and sold. G is included in scanned and sold. Other levels are aggregate only.",
+    "currency": "USD",
+    "scope": "34 people in the demo roster. The five other zone supervisors are contacts only."
+  }
+}

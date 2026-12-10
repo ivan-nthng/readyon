@@ -1,0 +1,356 @@
+/* Use Apple's native system face when available, with the platform UI fallback. */
+:root {
+  --font-hito-base-source: -apple-system;
+  --font-hito-display-source: -apple-system;
+  --font-hito-mono-source: ui-monospace;
+  --type-family-base: -apple-system, system-ui, "Helvetica Neue", Arial, sans-serif;
+  --type-family-display: var(--type-family-base);
+  --type-family-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --type-heading-sm-font-weight: var(--type-emphasis-medium);
+  --type-technical-sm-font-size: var(--ref-space-2-5);
+  --type-technical-sm-line-height: var(--ref-space-3);
+  --type-display-section-font-size: var(--ref-space-8);
+  --type-display-section-line-height: var(--ref-space-10);
+  --type-display-section-letter-spacing: var(--ref-font-tracking-slightly-tight);
+  --type-display-section-font-weight: var(--type-emphasis-regular);
+  --type-display-hero-font-size: var(--ref-space-10);
+  --type-display-hero-line-height: var(--ref-space-12);
+  --type-display-hero-letter-spacing: var(--ref-font-tracking-tight);
+  --type-display-hero-font-weight: var(--type-emphasis-regular);
+
+  /* ReadyOn Layout / Radius / Card. */
+  --card-radius-responsive-compact: var(--radius-layout-fixed-sm);
+  --card-radius-responsive-comfortable: var(--radius-layout-fixed-lg);
+
+  --readyon-glass-gallery: #cacaca1a;
+  --readyon-glass-quiet-light: #f2f2f29e;
+  --readyon-glass-dark: #0c111a85;
+  --readyon-accent-300: #98c8ff;
+  --readyon-card-glass-opacity: 64%;
+  --readyon-card-border-opacity: 6%;
+  --readyon-card-blur: var(--ref-space-5);
+}
+
+:root,
+[data-hito-color-scheme="light"],
+.readyon-app-background[data-backdrop="light"] {
+  --readyon-card-surface: rgb(from var(--readyon-glass-quiet-light) r g b / var(--readyon-card-glass-opacity));
+  --readyon-border-subtle: #0000001a;
+  --readyon-card-border: rgb(from var(--ref-color-basic-black) r g b / var(--readyon-card-border-opacity));
+  --readyon-card-text: var(--ref-color-basic-black);
+  --readyon-card-muted: #6a6a6a;
+  --readyon-card-chip: #00000014;
+  --readyon-card-accent: var(--color-text-accent-default);
+}
+
+[data-hito-color-scheme="dark"],
+.readyon-app-background[data-backdrop="dark"] {
+  --readyon-card-surface: rgb(from var(--readyon-glass-dark) r g b / var(--readyon-card-glass-opacity));
+  --readyon-border-subtle: #ffffff1a;
+  --readyon-card-border: rgb(from var(--ref-color-basic-white) r g b / var(--readyon-card-border-opacity));
+  --readyon-card-text: var(--ref-color-basic-white);
+  --readyon-card-muted: #b0b0b0;
+  --readyon-card-chip: #ffffff14;
+  --readyon-card-accent: var(--readyon-accent-300);
+}
+
+/* ReadyOn Layout sm/md and lg/xl. Hito handles custom density presets. */
+:root:not([data-hito-layout-density="compact"], [data-hito-layout-density="spacious"]) {
+  --card-padding-responsive-compact: var(--ref-space-4);
+  --card-padding-responsive-comfortable: var(--ref-space-6);
+}
+
+@media (min-width: 64rem) {
+  :root:not([data-hito-layout-density="compact"], [data-hito-layout-density="spacious"]) {
+    --card-padding-responsive-compact: var(--ref-space-6);
+    --card-padding-responsive-comfortable: var(--ref-space-9);
+  }
+}
+
+/* Figma Colors roles, applied after primary palette validation. */
+:root[data-readyon-palette] {
+  --readyon-neutral-ink: var(--ref-color-basic-black);
+  --color-text-primary: var(--readyon-neutral-ink);
+  --color-text-secondary: rgb(from var(--readyon-neutral-ink) r g b / 70%);
+  --color-text-muted: #6a6a6a;
+  --input-frame-placeholder-active-color: var(--color-text-muted);
+  --color-border-subtle: var(--readyon-border-subtle);
+  --color-border-default: rgb(from var(--readyon-neutral-ink) r g b / 20%);
+  --color-border-strong: rgb(from var(--readyon-neutral-ink) r g b / var(--ref-opacity-48));
+  --button-secondary-neutral-border: var(--color-border-default);
+  --color-surface-neutral-subtle-hover: rgb(from var(--readyon-neutral-ink) r g b / var(--ref-opacity-8));
+  --color-surface-neutral-subtle-pressed: rgb(from var(--readyon-neutral-ink) r g b / var(--ref-opacity-12));
+  --color-surface-canvas: var(--ref-color-basic-white);
+  --color-surface-base: #f5f5f5;
+  --readyon-control-hover: color-mix(in srgb, var(--color-surface-base), var(--color-text-primary) 8%);
+  --readyon-control-active: color-mix(in srgb, var(--color-surface-base), var(--color-text-primary) 12%);
+  --editable-text-editing-border: var(--ref-color-brand-600);
+  --color-surface-raised: var(--ref-color-basic-white);
+  --readyon-surface-quiet: #f2f2f2;
+  --readyon-background-navy: #264a70;
+  --readyon-background-slate: #30445b;
+  --readyon-background-graphite: #252931;
+  --readyon-background-base-dark: #27374a;
+  --readyon-tooltip-surface: #233449;
+  --readyon-tooltip-border: rgb(from var(--ref-color-basic-white) r g b / 20%);
+  --readyon-shadow-field: var(--ref-shadow-offset-x-0) var(--ref-shadow-offset-y-8)
+    var(--ref-shadow-blur-24) rgb(from var(--ref-color-basic-black) r g b / var(--ref-opacity-8));
+  --color-surface-overlay: var(--color-surface-raised);
+  --readyon-color-accent-soft: #d6e4fd;
+  --color-surface-accent-subtle-default: var(--readyon-color-accent-soft);
+  --color-surface-accent-subtle-hover: #c2ddff;
+  --color-surface-accent-subtle-pressed: var(--readyon-accent-300);
+  --color-surface-info-subtle-default: var(--color-surface-accent-subtle-default);
+  --color-surface-info-subtle-hover: var(--color-surface-accent-subtle-hover);
+  --color-surface-info-subtle-pressed: var(--color-surface-accent-subtle-pressed);
+  --color-surface-info-strong-default: var(--color-surface-accent-strong-default);
+  --color-surface-info-strong-hover: var(--color-surface-accent-strong-hover);
+  --color-surface-info-strong-pressed: var(--color-surface-accent-strong-pressed);
+  --color-foreground-on-info-strong: var(--color-foreground-on-accent-strong);
+  --color-text-info-default: var(--color-text-accent-default);
+  --color-text-info-hover: var(--color-text-accent-hover);
+  --color-icon-info-default: var(--color-icon-accent-default);
+  --color-icon-info-hover: var(--color-icon-accent-hover);
+  --color-border-info-subtle: var(--color-border-accent-subtle);
+  --color-border-info-default: var(--color-border-accent-default);
+  --color-border-info-hover: var(--color-border-accent-hover);
+  --button-primary-info-background-default: var(--button-primary-accent-background-default);
+  --button-primary-info-background-hover: var(--button-primary-accent-background-hover);
+  --button-primary-info-background-pressed: var(--button-primary-accent-background-pressed);
+  --button-primary-info-foreground: var(--button-primary-accent-foreground);
+  --button-info-foreground-default: var(--color-text-accent-default);
+  --button-info-foreground-hover: var(--color-text-accent-hover);
+  --button-secondary-info-border: var(--button-secondary-accent-border);
+  --color-surface-scrim: #0009;
+  --radius-ui-sm: calc(var(--ref-space-1-5) * var(--radius-scale));
+  --radius-ui-md: calc(var(--ref-space-2) * var(--radius-scale));
+  --radius-ui-lg: calc(var(--ref-space-3) * var(--radius-scale));
+}
+
+.readyon-app-background {
+  position: relative;
+  isolation: isolate;
+  min-block-size: 100dvh;
+  color: var(--color-text-primary);
+  background-color: var(--readyon-ambient-canvas, var(--color-surface-canvas));
+  --readyon-glass-quiet: var(--readyon-glass-quiet-light);
+  --readyon-control-fill: var(--color-surface-base);
+  --readyon-blue-glow: rgb(from var(--ref-color-brand-300) r g b / 48%);
+  --readyon-navy-glow: rgb(from var(--readyon-color-accent-soft) r g b / 72%);
+  --readyon-graphite-glow: rgb(from var(--readyon-surface-quiet) r g b / 84%);
+  --readyon-slate-glow: rgb(from var(--ref-color-brand-200) r g b / 24%);
+}
+
+.readyon-app-background[data-backdrop="dark"] {
+  color-scheme: dark;
+  --readyon-ambient-canvas: #0c111a;
+  --color-surface-base: var(--readyon-background-base-dark);
+  --color-text-primary: var(--ref-color-basic-white);
+  --color-text-secondary: rgb(from var(--color-text-primary) r g b / 70%);
+  --color-text-muted: #c3cad4;
+  --color-icon-default: var(--color-text-primary);
+  --color-icon-secondary: var(--color-text-muted);
+  --color-icon-muted: var(--color-text-muted);
+  --input-frame-placeholder-active-color: var(--color-text-muted);
+  --color-border-subtle: rgb(from var(--color-text-primary) r g b / 20%);
+  --color-border-default: rgb(from var(--color-text-primary) r g b / 24%);
+  --button-secondary-neutral-border: var(--color-border-default);
+  --readyon-glass-quiet: rgb(from var(--readyon-surface-quiet) r g b / 10%);
+  --readyon-control-fill: var(--readyon-glass-quiet);
+  --readyon-info-fill: rgb(from var(--ref-color-brand-300) r g b / 18%);
+  --readyon-info-icon: var(--ref-color-brand-300);
+  --readyon-blue-glow: rgb(from var(--ref-color-brand-600) r g b / 24%);
+  --readyon-navy-glow: rgb(from var(--readyon-background-navy) r g b / 88%);
+  --readyon-graphite-glow: rgb(from var(--readyon-background-graphite) r g b / 92%);
+  --readyon-slate-glow: rgb(from var(--readyon-background-slate) r g b / 62%);
+  --color-surface-neutral-subtle-hover: rgb(from var(--readyon-surface-quiet) r g b / 15%);
+  --color-surface-neutral-subtle-pressed: rgb(from var(--readyon-surface-quiet) r g b / 20%);
+  --readyon-control-hover: var(--color-surface-neutral-subtle-hover);
+  --readyon-control-active: var(--color-surface-neutral-subtle-pressed);
+  --color-surface-overlay: #0c111a85;
+  --focus-indicator-color: var(--ref-color-brand-300);
+  --editable-text-editing-border: var(--focus-indicator-color);
+  --button-primary-accent-background-default: var(--ref-color-brand-600);
+  --button-primary-accent-background-hover: var(--ref-color-brand-700);
+  --button-primary-accent-background-pressed: var(--ref-color-brand-800);
+  --button-primary-accent-foreground: var(--ref-color-basic-white);
+}
+
+.readyon-app-background::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  content: "";
+  /* Crop only the decorative color layer. */
+  clip-path: inset(0);
+  filter: blur(var(--ref-shadow-blur-24));
+  background-image:
+    radial-gradient(ellipse 46% 42% at 87% 18%, var(--readyon-blue-glow) 20%, transparent),
+    radial-gradient(ellipse 78% 54% at 17% 39%, var(--readyon-navy-glow) 20%, transparent),
+    radial-gradient(ellipse 65% 54% at 90% 93%, var(--readyon-graphite-glow) 20%, transparent),
+    radial-gradient(ellipse 56% 49% at 20% 82%, var(--readyon-slate-glow) 20%, transparent);
+}
+
+:root[data-readyon-palette] :is([data-hito-input-frame], textarea[data-size][data-appearance]) {
+  --color-surface-neutral-subtle-default: var(--readyon-control-fill, var(--color-surface-base));
+  --color-surface-neutral-subtle-hover: var(--readyon-control-hover);
+  --color-surface-neutral-subtle-pressed: var(--readyon-control-active);
+}
+
+:root[data-readyon-palette] :is([data-hito-input-frame], textarea[data-appearance])[data-size="lg"] {
+  --input-frame-height: var(--ref-space-12);
+  --input-frame-radius: var(--radius-ui-lg);
+  --input-frame-padding-inline: var(--ref-space-3);
+  --input-frame-font-weight: var(--type-emphasis-regular);
+}
+
+:root[data-readyon-palette] [data-size][data-mode]:has(input[data-handle]) {
+  --slider-control-height: var(--ref-space-5);
+  --slider-thumb-size: var(--ref-space-5);
+  --slider-shape: var(--radius-shape-round);
+  --slider-rail-color: var(--color-border-default);
+}
+
+:root[data-readyon-palette] [data-size][data-mode]:has(input[data-handle]):not([data-disabled="true"]) {
+  --slider-fill-color: var(--ref-color-brand-600);
+}
+
+:root[data-readyon-palette] [data-size][data-mode]:has(input[data-handle]) :has(> [data-slider-travel]) {
+  block-size: var(--ref-space-1-5);
+}
+
+:root[data-readyon-palette] [data-message-kind="inline"][data-intent="info"] {
+  --message-surface: var(--readyon-info-fill, var(--readyon-color-accent-soft));
+  --icon-color: var(--readyon-info-icon, var(--ref-color-brand-700));
+}
+
+@media (forced-colors: none) {
+  :root[data-readyon-palette] [role="tooltip"] {
+    background: var(--readyon-tooltip-surface);
+    color: var(--ref-color-basic-white);
+    border-radius: var(--radius-layout-fixed-sm);
+    border: var(--border-width-default) solid var(--readyon-tooltip-border);
+  }
+}
+
+/* ReadyOn Body/XS uses the public Hito body style with smaller metrics. */
+.readyon-body-xs {
+  --type-body-sm-font-size: var(--ref-space-3);
+  --type-body-sm-line-height: var(--ref-space-4);
+}
+
+.readyon-button-shapes .readyon-button-review-rounded {
+  --button-radius: var(--radius-ui-lg);
+  --button-padding-inline: var(--ui-space-3xl);
+}
+
+.readyon-button-pill {
+  --button-radius: var(--radius-shape-round);
+  --button-padding-inline: var(--ui-space-3xl);
+  --button-padding-inline-occupied: var(--ui-space-2xl);
+}
+
+.readyon-button-pill[data-size="sm"] {
+  --button-padding-inline: var(--ui-space-2xl);
+  --button-padding-inline-occupied: var(--ui-space-lg);
+}
+
+.readyon-button-pill[data-size="lg"] {
+  --button-padding-inline: var(--ui-space-4xl);
+  --button-padding-inline-occupied: var(--ui-space-3xl);
+}
+
+.readyon-button-pill[data-size="xl"] {
+  --button-padding-inline: var(--ui-space-5xl);
+  --button-padding-inline-occupied: var(--ui-space-4xl);
+}
+
+.readyon-menu {
+  border-radius: var(--radius-layout-fixed-md);
+  background: var(--color-surface-overlay);
+  backdrop-filter: blur(20px);
+}
+
+.readyon-menu-comfortable {
+  --menu-inset: var(--ui-space-sm);
+  --type-ui-md-font-size: var(--type-ui-lg-font-size);
+  --type-ui-md-line-height: var(--type-ui-lg-line-height);
+  --ui-icon-size-md: var(--ui-icon-size-lg);
+  border-radius: var(--radius-layout-fixed-lg);
+}
+
+.readyon-menu-comfortable [data-menu-command-id] {
+  --list-item-height: var(--ui-control-height-lg);
+  --list-item-radius: var(--radius-ui-lg);
+  --list-item-inline: var(--ui-space-2xl);
+  --list-item-block: var(--ui-space-md);
+}
+
+/* The Figma Card source uses Background/Glass/Card and Border/Glass/Card. */
+[data-card] {
+  --color-text-primary: var(--readyon-card-text);
+  --color-text-muted: var(--readyon-card-muted);
+  --color-border-subtle: var(--readyon-border-subtle);
+
+  border: var(--border-width-default) solid var(--readyon-card-border, var(--color-border-subtle));
+}
+
+@media (forced-colors: none) {
+  [data-card]:not([data-hito-owned-tint-paint="card"]) {
+    background: var(--readyon-card-surface);
+    backdrop-filter: blur(var(--readyon-card-blur));
+  }
+}
+
+/* Figma Glass styles and their matching surface paints. */
+.readyon-glass {
+  background: var(--readyon-glass-fill);
+  border: var(--border-width-default) solid var(--readyon-glass-border, transparent);
+  border-radius: var(--readyon-glass-radius, var(--radius-layout-fixed-sm));
+  backdrop-filter: var(--readyon-glass-effect);
+}
+
+.readyon-glass[data-effect="menu-scrim"] {
+  --readyon-glass-fill: var(--color-surface-scrim);
+  --readyon-glass-effect: blur(10px);
+}
+
+.readyon-glass[data-effect="gallery-card"] {
+  --readyon-glass-fill: var(--readyon-glass-gallery);
+  --readyon-glass-border: var(--color-border-subtle);
+  --readyon-glass-radius: var(--radius-layout-fixed-lg);
+  --readyon-glass-effect: blur(15px);
+}
+
+.readyon-app-background [data-effect="gallery-card"] {
+  --readyon-glass-fill: var(--readyon-glass-quiet);
+  --readyon-glass-border: var(--color-border-subtle);
+}
+
+.readyon-glass[data-effect="consent-scrim"] {
+  --readyon-glass-fill: var(--color-surface-scrim);
+  --readyon-glass-effect: blur(16px);
+}
+
+.readyon-glass[data-effect="product-glass"] {
+  --readyon-glass-fill: var(--readyon-glass-dark);
+  --readyon-glass-border: #ffffff33;
+  --readyon-glass-radius: var(--ref-space-5);
+  --readyon-glass-effect: blur(20px) saturate(1.25);
+}
+
+.readyon-glass[data-effect="navigation-tag"] {
+  --readyon-glass-fill: #18181866;
+  --readyon-glass-border: #ffffff33;
+  --readyon-glass-radius: var(--radius-shape-round);
+  --readyon-glass-effect: blur(32px);
+}
+
+.readyon-glass[data-effect="navigation-link"] {
+  --readyon-glass-fill: #18181880;
+  --readyon-glass-border: #ffffff33;
+  --readyon-glass-radius: var(--radius-layout-fixed-xs);
+  --readyon-glass-effect: blur(40px);
+}

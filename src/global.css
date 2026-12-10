@@ -1,0 +1,708 @@
+@import '@hito-ds/react/styles.css';
+@import "./readyon-theme.css";
+/* Application styles, shared by app and Storybook. */
+body { margin: 0; background: var(--color-surface-canvas); color: var(--color-text-primary); font-family: var(--type-family-base); }
+.readyon-example { padding: 1rem; display: grid; gap: 1rem; max-width: 30rem; }
+output { display: block; }
+
+.readyon-example h1 {
+  font-family: var(--type-family-display);
+  font-size: var(--type-heading-sm-font-size);
+  font-weight: var(--type-heading-sm-font-weight);
+  line-height: var(--type-heading-sm-line-height);
+  letter-spacing: var(--type-heading-sm-letter-spacing);
+}
+
+.readyon-theme-review {
+  max-inline-size: 48rem;
+  padding: var(--ref-space-4);
+}
+
+.readyon-theme-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ref-space-2);
+  margin-block: var(--ref-space-4);
+}
+
+.readyon-button-shapes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ref-space-6);
+}
+
+.readyon-button-shapes > div {
+  display: grid;
+  justify-items: start;
+  gap: var(--ref-space-2);
+}
+
+.readyon-button-shapes h4 {
+  margin: 0;
+}
+
+.readyon-muted-text {
+  color: var(--color-text-muted);
+}
+
+.readyon-glass-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  gap: var(--ref-space-4);
+}
+
+.readyon-glass-grid figure {
+  margin: 0;
+}
+
+.readyon-glass-backdrop {
+  display: grid;
+  align-items: center;
+  min-block-size: var(--ref-space-20);
+  padding: var(--ref-space-3);
+  border-radius: var(--radius-layout-fixed-lg);
+  background: radial-gradient(circle at 25% 20%, var(--ref-color-brand-600) 32%, transparent 33%),
+    radial-gradient(circle at 75% 80%, var(--ref-color-brand-300) 35%, transparent 36%),
+    var(--color-surface-overlay);
+}
+
+.readyon-glass-backdrop .readyon-glass {
+  min-block-size: var(--ref-space-10);
+}
+
+.readyon-controls {
+  box-sizing: border-box;
+  display: grid;
+  gap: var(--ref-space-6);
+  max-inline-size: 48rem;
+  margin-inline: auto;
+  padding: var(--ref-space-6);
+}
+
+.readyon-controls :where(h1, h2, p) {
+  margin: 0;
+}
+
+.readyon-library-panel {
+  display: grid;
+  justify-items: start;
+  gap: var(--ref-space-6);
+}
+
+.readyon-library-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ref-space-2);
+}
+
+.readyon-library-panel > :where(div, [role="group"]) {
+  inline-size: 100%;
+}
+
+.readyon-note,
+.readyon-control-section,
+.readyon-note form {
+  display: grid;
+  gap: var(--ref-space-3);
+  min-inline-size: 0;
+}
+
+.readyon-note {
+  padding: var(--ref-space-5);
+}
+
+.readyon-note-field {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: var(--ref-space-2);
+  min-block-size: var(--ref-space-16);
+  padding-inline: var(--ref-space-3);
+  border: var(--border-width-default) solid var(--color-border-subtle);
+  border-radius: var(--radius-layout-fixed-lg);
+  background: var(--readyon-glass-quiet);
+  box-shadow: var(--readyon-shadow-field);
+
+  --readyon-control-fill: transparent;
+  --readyon-control-hover: transparent;
+  --readyon-control-active: transparent;
+  --radius-ui-xl: var(--radius-layout-fixed-lg);
+  --ui-space-2xl: var(--ref-space-1);
+  --type-ui-xl-font-size: var(--type-body-base-font-size);
+  --type-ui-xl-font-weight: var(--type-emphasis-regular);
+  --type-ui-xl-line-height: var(--type-body-base-line-height);
+}
+
+.readyon-note-field:focus-within {
+  border-color: var(--focus-indicator-color);
+  outline: var(--focus-indicator-width) solid var(--focus-indicator-color);
+  outline-offset: var(--focus-indicator-offset);
+}
+
+.readyon-note-field [data-hito-input-frame]:focus-within {
+  border-color: transparent;
+  outline-color: transparent;
+}
+
+.readyon-note-field input:focus {
+  caret-color: var(--focus-indicator-color);
+}
+
+.readyon-note-icon {
+  --icon-color: var(--ref-color-basic-white);
+
+  display: grid;
+  flex: none;
+  place-items: center;
+  inline-size: var(--ref-space-8);
+  block-size: var(--ref-space-8);
+  border-radius: var(--radius-shape-round);
+  background: var(--ref-color-brand-600);
+}
+
+.readyon-control-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--ref-space-2);
+}
+
+.readyon-standard-fields,
+.readyon-control-tiles {
+  display: grid;
+  align-items: start;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ref-space-3);
+}
+
+.readyon-standard-fields {
+  --hito-input-rest-border: var(--color-border-subtle);
+}
+
+.readyon-controls input::placeholder {
+  color: var(--color-text-muted);
+  opacity: 1;
+}
+
+.readyon-email-field label {
+  display: flex;
+  inline-size: 100%;
+  justify-content: space-between;
+}
+
+.readyon-control-tile {
+  display: grid;
+  gap: var(--ref-space-1);
+}
+
+@media (max-width: 34rem) {
+  .readyon-controls {
+    padding: var(--ref-space-4);
+  }
+
+  .readyon-standard-fields,
+  .readyon-control-tiles {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.readyon-demand-preview {
+  display: grid;
+  align-items: start;
+  justify-items: center;
+  box-sizing: border-box;
+  padding: var(--layout-space-fixed-xl) var(--layout-space-fixed-lg);
+}
+
+.readyon-demand-card {
+  --readyon-demand-live-chip: var(--readyon-card-chip);
+  --readyon-demand-live-dot: var(--color-icon-success-default);
+
+  box-sizing: border-box;
+  display: grid;
+  gap: var(--layout-space-responsive-md);
+  inline-size: min(100%, 26rem);
+}
+
+.readyon-demand-card :where(h2, h3, p, dl, dd) {
+  margin: 0;
+}
+
+.readyon-demand-identity {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: start;
+  gap: var(--ref-space-3);
+}
+
+.readyon-demand-identity > div {
+  min-inline-size: 0;
+}
+
+.readyon-demand-card .readyon-demand-contact {
+  --link-color: var(--readyon-card-accent);
+
+  display: inline;
+  overflow-wrap: anywhere;
+}
+
+.readyon-demand-card .readyon-demand-live {
+  color: inherit;
+  background: var(--readyon-demand-live-chip);
+}
+
+.readyon-demand-live > span {
+  color: inherit;
+}
+
+.readyon-demand-live [data-live-dot] {
+  background: var(--readyon-demand-live-dot);
+}
+
+.readyon-demand-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--ref-space-3);
+}
+
+.readyon-demand-metrics > div {
+  display: grid;
+  grid-template-rows: minmax(2lh, auto) auto 1fr;
+  align-items: start;
+  gap: var(--ref-space-1);
+  min-inline-size: 0;
+  font-size: var(--type-body-sm-font-size);
+  line-height: var(--type-body-sm-line-height);
+}
+
+.readyon-demand-metrics :where(dt, dd) {
+  overflow-wrap: anywhere;
+}
+
+.readyon-demand-delta,
+.readyon-demand-grade {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--ref-space-1);
+}
+
+.readyon-demand-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--ref-space-2);
+}
+
+.readyon-demand-muted {
+  color: var(--color-text-muted);
+}
+
+.readyon-demand-positive {
+  color: var(--color-text-success-default);
+}
+
+.readyon-demand-negative {
+  color: var(--color-text-destructive-default);
+}
+
+.readyon-demand-value {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: max-content;
+  max-inline-size: 100%;
+  padding: var(--ref-space-0-5) var(--ref-space-2);
+  border-radius: var(--radius-layout-fixed-sm);
+  background: var(--readyon-card-chip);
+  font-variant-numeric: tabular-nums;
+}
+
+.readyon-demand-section,
+.readyon-demand-chart {
+  display: grid;
+  gap: var(--ref-space-2);
+  min-inline-size: 0;
+}
+
+.readyon-demand-chart {
+  --readyon-demand-plot-color: var(--ref-color-brand-600);
+}
+
+.readyon-demand-plot {
+  position: relative;
+  block-size: var(--ref-space-20);
+  border-radius: var(--radius-ui-sm);
+  touch-action: pan-y;
+}
+
+.readyon-demand-plot svg {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  overflow: visible;
+}
+
+.readyon-demand-area-color {
+  stop-color: var(--readyon-demand-plot-color);
+}
+
+.readyon-demand-area-color:first-child {
+  stop-opacity: var(--ref-opacity-24);
+}
+
+.readyon-demand-guide,
+.readyon-demand-cursor,
+.readyon-demand-line {
+  vector-effect: non-scaling-stroke;
+}
+
+.readyon-demand-guide {
+  stroke: var(--color-border-subtle);
+  stroke-width: var(--border-width-default);
+}
+
+.readyon-demand-cursor {
+  stroke: var(--readyon-demand-plot-color);
+  stroke-width: var(--border-width-default);
+  stroke-dasharray: 3 4;
+}
+
+.readyon-demand-line {
+  fill: none;
+  stroke: var(--readyon-demand-plot-color);
+  stroke-width: var(--ref-border-width-2);
+}
+
+.readyon-demand-point {
+  position: absolute;
+  box-sizing: border-box;
+  inline-size: var(--ref-space-2);
+  block-size: var(--ref-space-2);
+  border: var(--border-width-default) solid var(--ref-color-basic-white);
+  border-radius: var(--radius-shape-round);
+  background: var(--readyon-demand-plot-color);
+  translate: -50% -50%;
+  pointer-events: none;
+}
+
+.readyon-demand-ticks {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--ref-space-1);
+  color: var(--color-text-muted);
+}
+
+.readyon-demand-ticks > * {
+  color: inherit;
+}
+
+.readyon-demand-ticks > :first-child {
+  color: var(--color-text-primary);
+}
+
+.readyon-demand-readout {
+  color: var(--color-text-muted);
+  font-size: var(--type-ui-sm-font-size);
+  line-height: var(--type-ui-sm-line-height);
+  font-variant-numeric: tabular-nums;
+}
+
+.readyon-demand-progress {
+  --progress-fill: var(--color-surface-success-strong-default);
+}
+
+.readyon-demand-assistive {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ReadyOn's opt-in Card mode keeps surface tokens while giving content the full width. */
+[data-card][data-readyon-card-padding="none"] {
+  padding: var(--ref-space-0);
+}
+
+.readyon-shift-preview {
+  display: grid;
+  align-items: start;
+  justify-items: center;
+  padding: var(--layout-space-fixed-xl) var(--layout-space-fixed-lg);
+}
+
+.readyon-shift-card {
+  --readyon-shift-content-inline: var(--layout-space-fixed-xl);
+  --readyon-shift-divider: var(--border-width-default) solid var(--readyon-card-border);
+  inline-size: min(100%, 24.5rem);
+}
+
+.readyon-shift-card :where(h2, p, ul) {
+  margin: 0;
+}
+
+.readyon-shift-heading {
+  display: grid;
+  gap: var(--ref-space-2-5);
+  justify-items: start;
+  padding: var(--layout-space-fixed-lg) var(--readyon-shift-content-inline, var(--layout-space-fixed-xl));
+}
+
+.readyon-shift-card > .readyon-shift-heading,
+.readyon-shift-intervals > li:not(:last-child) > .readyon-shift-row {
+  border-block-end: var(--readyon-shift-divider);
+}
+
+.readyon-shift-intervals {
+  list-style: none;
+  padding: 0;
+}
+
+.readyon-shift-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) minmax(0, max-content) auto;
+  align-items: center;
+  gap: var(--ref-space-2);
+  inline-size: 100%;
+  min-block-size: var(--ui-interaction-target-min);
+  padding: var(--layout-space-fixed-md) var(--readyon-shift-content-inline);
+  margin: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.readyon-shift-row:hover {
+  background: var(--readyon-card-chip);
+}
+
+.readyon-shift-row:focus-visible {
+  position: relative;
+  z-index: 1;
+  outline: var(--focus-indicator-width) solid var(--focus-indicator-color);
+  outline-offset: calc(-1 * var(--focus-indicator-width));
+}
+
+.readyon-shift-row-status {
+  justify-self: end;
+  text-align: end;
+}
+
+.readyon-shift-assignment {
+  display: grid;
+  min-inline-size: 0;
+}
+
+.readyon-shift-muted {
+  color: var(--readyon-card-muted);
+}
+
+.readyon-shift-status-icon {
+  --ui-icon-size-sm: var(--ref-space-3);
+  --icon-color: var(--ref-color-basic-white);
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  inline-size: var(--ref-space-5);
+  block-size: var(--ref-space-5);
+  border: var(--readyon-shift-divider);
+  border-radius: var(--ref-space-1-5);
+  background: var(--readyon-shift-status-fill);
+}
+
+.readyon-shift-status-icon[data-status="replacement"] { --readyon-shift-status-fill: var(--ref-color-red-600); }
+.readyon-shift-status-icon[data-status="awaiting"] { --readyon-shift-status-fill: var(--ref-color-yellow-700); }
+.readyon-shift-status-icon[data-status="confirmed"] { --readyon-shift-status-fill: var(--ref-color-green-600); }
+
+[data-hito-color-scheme="dark"] .readyon-shift-status-icon[data-status="replacement"] {
+  --readyon-shift-status-fill: var(--ref-color-red-500);
+}
+
+[data-hito-color-scheme="dark"] .readyon-shift-status-icon[data-status="confirmed"] {
+  --readyon-shift-status-fill: var(--ref-color-green-700);
+}
+
+.readyon-shift-dialog-actions {
+  justify-content: end;
+  padding-block: var(--ref-space-0) var(--layout-space-fixed-lg);
+  padding-inline: var(--layout-space-fixed-lg);
+}
+
+@media (max-width: 22rem) {
+  .readyon-shift-card { --readyon-shift-content-inline: var(--layout-space-fixed-lg); }
+  .readyon-shift-row { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .readyon-shift-row-status { grid-column: 2; grid-row: 2; justify-self: start; text-align: start; }
+  .readyon-shift-row > :last-child { grid-column: 3; grid-row: 1 / span 2; }
+}
+
+@media (forced-colors: active) {
+  .readyon-shift-card { --readyon-shift-divider: var(--border-width-default) solid CanvasText; }
+  .readyon-shift-status-icon { --icon-color: CanvasText; }
+}
+
+.readyon-activity-card {
+  display: grid;
+  gap: var(--layout-space-fixed-md);
+  inline-size: min(100%, 24.5rem);
+}
+
+.readyon-activity-card :where(h2, p, ol) {
+  margin: 0;
+}
+
+.readyon-activity-list {
+  display: grid;
+  gap: var(--layout-space-fixed-sm);
+  padding: 0;
+  list-style: none;
+}
+
+.readyon-activity-row {
+  --readyon-activity-icon-size: var(--ref-space-4);
+  --readyon-activity-column-gap: var(--ref-space-2);
+
+  padding-block: var(--ref-space-0-5);
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.readyon-activity-header {
+  display: grid;
+  grid-template-columns: var(--readyon-activity-icon-size) minmax(0, 1fr) max-content;
+  align-items: center;
+  column-gap: var(--readyon-activity-column-gap);
+}
+
+.readyon-activity-time,
+.readyon-activity-description {
+  color: var(--readyon-card-muted);
+}
+
+.readyon-activity-time {
+  display: grid;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.readyon-activity-time > span {
+  color: inherit;
+}
+
+.readyon-activity-description {
+  padding-inline-start: calc(var(--readyon-activity-icon-size) + var(--readyon-activity-column-gap));
+}
+
+.readyon-activity-icon {
+  --ui-icon-size-sm: var(--ref-space-3);
+  --icon-color: var(--ref-color-basic-white);
+  --readyon-activity-icon-fill: var(--ref-color-neutral-800);
+
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  inline-size: var(--readyon-activity-icon-size);
+  block-size: var(--readyon-activity-icon-size);
+  border: var(--border-width-default) solid var(--color-border-subtle);
+  border-radius: var(--ref-space-1);
+  background: var(--readyon-activity-icon-fill);
+}
+
+.readyon-activity-icon[data-status="call-out"] { --readyon-activity-icon-fill: var(--ref-color-red-600); }
+.readyon-activity-icon[data-status="matching"] { --readyon-activity-icon-fill: var(--ref-color-blue-700); }
+.readyon-activity-icon[data-status="outreach"] { --readyon-activity-icon-fill: var(--ref-color-orange-600); }
+.readyon-activity-icon[data-status="waiting"] { --readyon-activity-icon-fill: var(--ref-color-yellow-700); }
+.readyon-activity-icon[data-status="accepted"] { --readyon-activity-icon-fill: var(--ref-color-green-600); }
+
+@media (forced-colors: active) {
+  .readyon-activity-icon {
+    --icon-color: CanvasText;
+    border-color: CanvasText;
+  }
+}
+
+:root,
+[data-ui-appearance="sm"] {
+  --readyon-metadata-icon: var(--ref-space-4);
+  --readyon-metadata-gap: var(--ref-space-1);
+  --readyon-metadata-block: var(--ref-space-0-5);
+  --readyon-metadata-inline: var(--ref-space-2);
+  --readyon-metadata-radius: var(--radius-ui-sm);
+  --readyon-metadata-font-size: var(--type-ui-sm-font-size);
+  --readyon-metadata-line-height: var(--type-ui-sm-line-height);
+}
+
+[data-ui-appearance="md"] {
+  --readyon-metadata-icon: var(--ref-space-5);
+  --readyon-metadata-gap: var(--ref-space-1-5);
+  --readyon-metadata-block: var(--ref-space-1);
+  --readyon-metadata-inline: var(--ref-space-3);
+  --readyon-metadata-radius: var(--radius-ui-md);
+  --readyon-metadata-font-size: var(--type-ui-md-font-size);
+  --readyon-metadata-line-height: var(--type-ui-md-line-height);
+}
+
+[data-ui-appearance="lg"] {
+  --readyon-metadata-icon: var(--ref-space-6);
+  --readyon-metadata-gap: var(--ref-space-1-5);
+  --readyon-metadata-block: var(--ref-space-1-5);
+  --readyon-metadata-inline: var(--ref-space-3-5);
+  --readyon-metadata-radius: var(--radius-ui-lg);
+  --readyon-metadata-font-size: var(--type-ui-lg-font-size);
+  --readyon-metadata-line-height: var(--type-ui-lg-line-height);
+}
+
+[data-ui-appearance="xl"] {
+  --readyon-metadata-icon: var(--ref-space-7);
+  --readyon-metadata-gap: var(--ref-space-1-5);
+  --readyon-metadata-block: var(--ref-space-2);
+  --readyon-metadata-inline: var(--ref-space-4);
+  --readyon-metadata-radius: var(--radius-ui-lg);
+  --readyon-metadata-font-size: var(--type-ui-xl-font-size);
+  --readyon-metadata-line-height: var(--type-ui-xl-line-height);
+}
+
+.readyon-metadata-tag {
+  --ui-icon-size-sm: var(--readyon-metadata-icon);
+  --icon-color: var(--readyon-card-accent);
+
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--readyon-metadata-gap);
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  padding: var(--readyon-metadata-block) var(--readyon-metadata-inline);
+  border-radius: var(--readyon-metadata-radius);
+  background: var(--readyon-card-chip);
+}
+
+.readyon-metadata-tag > .readyon-metadata-tag-label {
+  --tag-gap: var(--readyon-metadata-gap);
+  --icon-color: var(--readyon-card-accent);
+
+  flex: 0 1 auto;
+  align-self: center;
+  block-size: auto;
+  padding: 0;
+  background: transparent;
+  color: var(--color-text-primary);
+  font-size: var(--readyon-metadata-font-size);
+  line-height: var(--readyon-metadata-line-height);
+}
+
+@media (forced-colors: active) {
+  .readyon-metadata-tag {
+    --icon-color: CanvasText;
+    outline: var(--border-width-default) solid CanvasText;
+  }
+
+  .readyon-metadata-tag > .readyon-metadata-tag-label {
+    --icon-color: CanvasText;
+    outline: none;
+  }
+}
